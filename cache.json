@@ -252,6 +252,7 @@
  "project:github.com/3dem/DynaMight": {
   "desc": "Tool for reconstruction and analysis of continuous heterogeneity of a cryo-EM dataset",
   "label": "3dem/DynaMight",
+  "license": "NOASSERTION",
   "pushed": "2025-09-18",
   "stars": 34,
   "url": "https://github.com/3dem/DynaMight"
@@ -259,6 +260,7 @@
  "project:github.com/3dem/model-angelo": {
   "desc": "Automatic atomic model building program for cryo-EM maps",
   "label": "3dem/model-angelo",
+  "license": "MIT",
   "pushed": "2026-12-15",
   "stars": 179,
   "url": "https://github.com/3dem/model-angelo"
@@ -266,6 +268,7 @@
  "project:github.com/3dem/relion": {
   "desc": "Image-processing software for cryo-electron microscopy",
   "label": "3dem/relion",
+  "license": "GPL-2.0",
   "pushed": "2026-12-17",
   "stars": 572,
   "url": "https://github.com/3dem/relion"
@@ -273,6 +276,7 @@
  "project:github.com/I2PC/xmipp3": {
   "desc": "Xmipp is a suite of image processing programs, primarily aimed at single-particle 3D electron microscopy.",
   "label": "I2PC/xmipp3",
+  "license": "GPL-3.0",
   "pushed": "2026-12-16",
   "stars": 44,
   "url": "https://github.com/I2PC/xmipp3"
@@ -280,6 +284,7 @@
  "project:github.com/IsoNet-cryoET/IsoNet": {
   "desc": "Self-supervised learning for isotropic cryoET reconstruction",
   "label": "IsoNet-cryoET/IsoNet",
+  "license": "MIT",
   "pushed": "2024-12-29",
   "stars": 92,
   "url": "https://github.com/IsoNet-cryoET/IsoNet"
@@ -287,6 +292,7 @@
  "project:github.com/IsoNet-cryoET/spIsoNet": {
   "desc": "Overcoming the preferred orientation problem in cryoEM with self-supervised deep-learning",
   "label": "IsoNet-cryoET/spIsoNet",
+  "license": "MIT",
   "pushed": "2026-11-30",
   "stars": 39,
   "url": "https://github.com/IsoNet-cryoET/spIsoNet"
@@ -294,6 +300,7 @@
  "project:github.com/MPI-Dortmund/tomotwin-cryoet": {
   "desc": "cryo-ET particle picking by representation and metric learning",
   "label": "MPI-Dortmund/tomotwin-cryoet",
+  "license": "MPL-2.0",
   "pushed": "2025-11-24",
   "stars": 48,
   "url": "https://github.com/MPI-Dortmund/tomotwin-cryoet"
@@ -301,6 +308,7 @@
  "project:github.com/SMLC-NYSBC/TARDIS": {
   "desc": "Transformer And Rapid Dimensionless Instance Segmentation",
   "label": "SMLC-NYSBC/TARDIS",
+  "license": "MIT",
   "pushed": "2026-12-06",
   "stars": 25,
   "url": "https://github.com/SMLC-NYSBC/TARDIS"
@@ -308,6 +316,7 @@
  "project:github.com/SMLC-NYSBC/ptolemy": {
   "desc": "Public release of Ptolemy package for automated targeting of Cryo-EM grids",
   "label": "SMLC-NYSBC/ptolemy",
+  "license": "NONE",
   "pushed": "2025-03-09",
   "stars": 18,
   "url": "https://github.com/SMLC-NYSBC/ptolemy"
@@ -315,6 +324,7 @@
  "project:github.com/StochasticAnalytics/emClarity": {
   "desc": null,
   "label": "StochasticAnalytics/emClarity",
+  "license": "LGPL-3.0",
   "pushed": "2025-09-04",
   "stars": 42,
   "url": "https://github.com/StochasticAnalytics/emClarity"
@@ -322,6 +332,7 @@
  "project:github.com/alexjnoble/VirtualIce": {
   "desc": "Half-synthetic cryoEM micrograph generator that projects pdbs>mrcs onto existing buffer cryoEM micrographs",
   "label": "alexjnoble/VirtualIce",
+  "license": "MIT",
   "pushed": "2024-10-25",
   "stars": 20,
   "url": "https://github.com/alexjnoble/VirtualIce"
@@ -329,6 +340,7 @@
  "project:github.com/asarnow/pyem": {
   "desc": "Python programs for electron microscopy",
   "label": "asarnow/pyem",
+  "license": "GPL-3.0",
   "pushed": "2026-09-12",
   "stars": 144,
   "url": "https://github.com/asarnow/pyem"
@@ -336,6 +348,7 @@
  "project:github.com/azazellochg/3DEM-conventions": {
   "desc": "Conventions for 3DEM software packages",
   "label": "azazellochg/3DEM-conventions",
+  "license": "GPL-3.0",
   "pushed": "2022-02-22",
   "stars": 19,
   "url": "https://github.com/azazellochg/3DEM-conventions"
@@ -343,6 +356,7 @@
  "project:github.com/bforsbe/OccuPy": {
   "desc": null,
   "label": "bforsbe/OccuPy",
+  "license": "GPL-3.0",
   "pushed": "2026-01-23",
   "stars": 20,
   "url": "https://github.com/bforsbe/OccuPy"
@@ -350,6 +364,7 @@
  "project:github.com/bpowell122/tomodrgn": {
   "desc": "Neural networks to analyze structural heterogeneity in cryo-electron sub-tomograms",
   "label": "bpowell122/tomodrgn",
+  "license": "GPL-3.0",
   "pushed": "2026-10-23",
   "stars": 33,
   "url": "https://github.com/bpowell122/tomodrgn"
@@ -357,6 +372,7 @@
  "project:github.com/bytedance/cryostar": {
   "desc": "Leveraging Structural Priors and Constraints for Cryo-EM Heterogeneous Reconstruction",
   "label": "bytedance/cryostar",
+  "license": "Apache-2.0",
   "pushed": "2024-11-04",
   "stars": 68,
   "url": "https://github.com/bytedance/cryostar"
@@ -364,6 +380,7 @@
  "project:github.com/ccpem/mrcfile": {
   "desc": "A Python implementation of the MRC2014 file format",
   "label": "ccpem/mrcfile",
+  "license": "BSD-3-Clause",
   "pushed": "2026-03-02",
   "stars": 85,
   "url": "https://github.com/ccpem/mrcfile"
@@ -371,6 +388,7 @@
  "project:github.com/chanzuckerberg/cryoet-data-portal": {
   "desc": "CryoET Data Portal",
   "label": "chanzuckerberg/cryoet-data-portal",
+  "license": "MIT",
   "pushed": "2026-12-17",
   "stars": 32,
   "url": "https://github.com/chanzuckerberg/cryoet-data-portal"
@@ -378,6 +396,7 @@
  "project:github.com/copick/copick": {
   "desc": "Definitions for a collaborative cryoET annotation tool.",
   "label": "copick/copick",
+  "license": "MIT",
   "pushed": "2026-12-12",
   "stars": 35,
   "url": "https://github.com/copick/copick"
@@ -385,6 +404,7 @@
  "project:github.com/cryoTUD/locscale": {
   "desc": null,
   "label": "cryoTUD/locscale",
+  "license": "NOASSERTION",
   "pushed": "2026-11-22",
   "stars": 8,
   "url": "https://github.com/cryoTUD/locscale"
@@ -392,6 +412,7 @@
  "project:github.com/cryoem-uoft/cryosparc-tools": {
   "desc": "Python library that enables scripting access to CryoSPARC, a cryo-EM software package.",
   "label": "cryoem-uoft/cryosparc-tools",
+  "license": "BSD-3-Clause",
   "pushed": "2026-12-15",
   "stars": 52,
   "url": "https://github.com/cryoem-uoft/cryosparc-tools"
@@ -399,6 +420,7 @@
  "project:github.com/cryoem/eman2": {
   "desc": "A scientific image processing software suite with a focus on CryoEM and CryoET",
   "label": "cryoem/eman2",
+  "license": "NONE",
   "pushed": "2026-12-02",
   "stars": 170,
   "url": "https://github.com/cryoem/eman2"
@@ -406,6 +428,7 @@
  "project:github.com/directelectron/deapi": {
   "desc": "The python api for interacting with DE Mission Control Software",
   "label": "directelectron/deapi",
+  "license": "MIT",
   "pushed": "2026-12-17",
   "stars": 7,
   "url": "https://github.com/directelectron/deapi"
@@ -413,6 +436,7 @@
  "project:github.com/eisfabian/PACEtomo": {
   "desc": "Parallel cryo electron tomography via beam image shift",
   "label": "eisfabian/PACEtomo",
+  "license": "GPL-3.0",
   "pushed": "2026-12-04",
   "stars": 46,
   "url": "https://github.com/eisfabian/PACEtomo"
@@ -420,6 +444,7 @@
  "project:github.com/eisfabian/SPACEtomo": {
   "desc": "Smart Parallel Automated Cryo Electron tomography",
   "label": "eisfabian/SPACEtomo",
+  "license": "GPL-3.0",
   "pushed": "2026-12-21",
   "stars": 26,
   "url": "https://github.com/eisfabian/SPACEtomo"
@@ -427,6 +452,7 @@
  "project:github.com/mgflast/Ais": {
   "desc": null,
   "label": "mgflast/Ais",
+  "license": "NONE",
   "pushed": "2026-12-13",
   "stars": 33,
   "url": "https://github.com/mgflast/Ais"
@@ -434,6 +460,7 @@
  "project:github.com/mgflast/easymode": {
   "desc": null,
   "label": "mgflast/easymode",
+  "license": "NOASSERTION",
   "pushed": "2026-12-11",
   "stars": 50,
   "url": "https://github.com/mgflast/easymode"
@@ -441,6 +468,7 @@
  "project:github.com/michael-0brien/cryojax": {
   "desc": "A cryo-electron microscopy image simulation library for building data analysis in JAX",
   "label": "michael-0brien/cryojax",
+  "license": "AGPL-3.0",
   "pushed": "2026-12-17",
   "stars": 55,
   "url": "https://github.com/michael-0brien/cryojax"
@@ -448,6 +476,7 @@
  "project:github.com/ml-struct-bio/CryoBench": {
   "desc": "Diverse and challenging datasets for the heterogeneity problem in cryo-EM",
   "label": "ml-struct-bio/CryoBench",
+  "license": "NONE",
   "pushed": "2026-06-02",
   "stars": 43,
   "url": "https://github.com/ml-struct-bio/CryoBench"
@@ -455,6 +484,7 @@
  "project:github.com/ml-struct-bio/cryodrgn": {
   "desc": "Neural networks for cryo-EM reconstruction",
   "label": "ml-struct-bio/cryodrgn",
+  "license": "GPL-3.0",
   "pushed": "2026-12-18",
   "stars": 397,
   "url": "https://github.com/ml-struct-bio/cryodrgn"
@@ -462,6 +492,7 @@
  "project:github.com/ml-struct-bio/drgnai": {
   "desc": null,
   "label": "ml-struct-bio/drgnai",
+  "license": "GPL-3.0",
   "pushed": "2026-04-07",
   "stars": 62,
   "url": "https://github.com/ml-struct-bio/drgnai"
@@ -469,6 +500,7 @@
  "project:github.com/pemsley/coot": {
   "desc": "Software for macromolecular model-building",
   "label": "pemsley/coot",
+  "license": "GPL-3.0",
   "pushed": "2026-12-19",
   "stars": 176,
   "url": "https://github.com/pemsley/coot"
@@ -476,6 +508,7 @@
  "project:github.com/rsanchezgarc/deepEMhancer": {
   "desc": "Deep learning for cryo-EM maps post-processing",
   "label": "rsanchezgarc/deepEMhancer",
+  "license": "Apache-2.0",
   "pushed": "2026-09-25",
   "stars": 62,
   "url": "https://github.com/rsanchezgarc/deepEMhancer"
@@ -483,6 +516,7 @@
  "project:github.com/scipion-em/scipion-app": {
   "desc": "Base Scipion application that is based on pyworkflow and all extension plugins",
   "label": "scipion-em/scipion-app",
+  "license": "GPL-3.0",
   "pushed": "2026-11-05",
   "stars": 7,
   "url": "https://github.com/scipion-em/scipion-app"
@@ -490,6 +524,7 @@
  "project:github.com/tbepler/topaz": {
   "desc": "Pipeline for particle picking in cryo-electron microscopy images using convolutional neural networks trained from positive and unlabeled examples. Also featuring micrograph and tomogram denoising with DNNs.",
   "label": "tbepler/topaz",
+  "license": "GPL-3.0",
   "pushed": "2026-11-13",
   "stars": 224,
   "url": "https://github.com/tbepler/topaz"
@@ -497,6 +532,7 @@
  "project:github.com/teamtomo/membrain-seg": {
   "desc": "membrane segmentation in 3D for cryo-ET",
   "label": "teamtomo/membrain-seg",
+  "license": "NOASSERTION",
   "pushed": "2026-07-20",
   "stars": 95,
   "url": "https://github.com/teamtomo/membrain-seg"
@@ -504,6 +540,7 @@
  "project:github.com/teamtomo/teamtomo": {
   "desc": "modular Python packages for cryo-EM and cryo-ET",
   "label": "teamtomo/teamtomo",
+  "license": "BSD-3-Clause",
   "pushed": "2026-12-21",
   "stars": 23,
   "url": "https://github.com/teamtomo/teamtomo"
@@ -511,6 +548,7 @@
  "project:github.com/turonova/novaCTF": {
   "desc": "3D-CTF correction for cryo-electron tomography",
   "label": "turonova/novaCTF",
+  "license": "NONE",
   "pushed": "2026-12-08",
   "stars": 34,
   "url": "https://github.com/turonova/novaCTF"
@@ -518,6 +556,7 @@
  "project:github.com/warpem/warp": {
   "desc": null,
   "label": "warpem/warp",
+  "license": "GPL-3.0",
   "pushed": "2026-12-18",
   "stars": 92,
   "url": "https://github.com/warpem/warp"
@@ -525,6 +564,7 @@
  "project:github.com/wright-cemrc-projects/cryoet-montage": {
   "desc": "SerialEM, Python, and Unity Simulations for Cryo-Electron Tomography and Montage Tomography.",
   "label": "wright-cemrc-projects/cryoet-montage",
+  "license": "MIT",
   "pushed": "2024-10-25",
   "stars": 17,
   "url": "https://github.com/wright-cemrc-projects/cryoet-montage"

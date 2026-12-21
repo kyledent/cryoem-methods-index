@@ -336,7 +336,14 @@
     },
     {
       "repo": "asarnow/pyem",
-      "area": "Workflows"
+      "area": "Workflows",
+      "papers": [
+        {
+          "kind": "software",
+          "label": "Zenodo 2019",
+          "url": "https://doi.org/10.5281/zenodo.3576630"
+        }
+      ]
     },
     {
       "repo": "ccpem/mrcfile",
@@ -351,7 +358,14 @@
     },
     {
       "repo": "teamtomo/teamtomo",
-      "area": "Cryo-ET"
+      "area": "Cryo-ET",
+      "papers": [
+        {
+          "kind": "software",
+          "label": "Zenodo 2026",
+          "url": "https://doi.org/10.5281/zenodo.18405652"
+        }
+      ]
     },
     {
       "repo": "teamtomo/membrain-seg",
@@ -735,7 +749,14 @@
     {
       "repo": "ccpem/ccpem-pipeliner",
       "host": "gitlab.com",
-      "area": "Workflows"
+      "area": "Workflows",
+      "papers": [
+        {
+          "kind": "paper",
+          "label": "Acta Cryst D 2017 (CCP-EM suite)",
+          "url": "https://doi.org/10.1107/S2059798317007859"
+        }
+      ]
     },
     {
       "repo": "ccpem/emda",

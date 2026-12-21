@@ -58,7 +58,7 @@ def fetch_project(p):
     """Return a host-neutral record for a project entry, or None."""
     host = p.get("host")
     if host:
-        d = gitlab(host, "projects/" + urllib.parse.quote(p["repo"], safe=""))
+        d = gitlab(host, "projects/" + urllib.parse.quote(p["repo"], safe="") + "?license=true")
         if not d:
             return None
         return {
@@ -67,6 +67,7 @@ def fetch_project(p):
             "stars": d.get("star_count", 0),
             "pushed": (d.get("last_activity_at") or "")[:10],
             "desc": d.get("description"),
+            "license": gitlab_license(d.get("license")),
         }
     d = gh(f"repos/{p['repo']}")
     if not d:
@@ -77,7 +78,76 @@ def fetch_project(p):
         "stars": d["stargazers_count"],
         "pushed": d["pushed_at"][:10],
         "desc": d["description"],
+        "license": (d.get("license") or {}).get("spdx_id") or "NONE",
     }
+
+
+# --- License analysis -------------------------------------------------------
+
+PERMISSIVE = {"MIT", "BSD-2-CLAUSE", "BSD-3-CLAUSE", "APACHE-2.0", "ISC", "UNLICENSE", "0BSD",
+              "ZLIB", "BSL-1.0", "MIT-0", "CC0-1.0", "PSF-2.0"}
+WEAK_COPYLEFT = {"LGPL-2.1", "LGPL-3.0", "LGPL-2.1-ONLY", "LGPL-3.0-ONLY", "LGPL-2.1-OR-LATER",
+                 "LGPL-3.0-OR-LATER", "MPL-2.0", "EPL-1.0", "EPL-2.0", "CDDL-1.0"}
+COPYLEFT = {"GPL-2.0", "GPL-3.0", "GPL-2.0-ONLY", "GPL-3.0-ONLY", "GPL-2.0-OR-LATER",
+            "GPL-3.0-OR-LATER", "AGPL-3.0", "AGPL-3.0-ONLY", "AGPL-3.0-OR-LATER"}
+
+
+def gitlab_license(lic):
+    """GitLab gives keys like 'mit', 'gpl-3.0', 'other'; normalise to SPDX-style ids."""
+    if not lic:
+        return "NONE"
+    key = (lic.get("key") or "").upper()
+    return "NOASSERTION" if key in ("", "OTHER") else key
+
+
+def license_class(spdx):
+    s = (spdx or "UNKNOWN").upper()
+    if s == "NONE":
+        return "None"
+    if s == "NOASSERTION":
+        return "Non-standard"
+    if s == "UNKNOWN":
+        return "Unknown"
+    if s in PERMISSIVE:
+        return "Permissive"
+    if s in WEAK_COPYLEFT:
+        return "Weak copyleft"
+    if s in COPYLEFT:
+        return "Copyleft"
+    return "Other"
+
+
+def render_license(spdx):
+    cls = license_class(spdx)
+    if cls == "None":
+        return "⚠️ none"
+    if cls == "Non-standard":
+        return "⚠️ non-standard"
+    if cls == "Unknown":
+        return "?"
+    return f"{spdx} ({cls.lower()})"
+
+
+def license_section(projects):
+    order = ["Permissive", "Weak copyleft", "Copyleft", "Other", "Non-standard", "None", "Unknown"]
+    counts = {c: 0 for c in order}
+    flagged = []
+    for _, r in projects:
+        cls = license_class(r.get("license"))
+        counts[cls] += 1
+        if cls in ("None", "Non-standard", "Unknown"):
+            flagged.append((r["label"], r["url"], cls))
+    out = ["## License analysis", "",
+           "Licenses as detected by the GitHub and GitLab APIs. Check the repository before relying on this.", "",
+           "| Class | Projects |", "|---|---|"]
+    out += [f"| {c} | {counts[c]} |" for c in order if counts[c]]
+    out.append("")
+    if flagged:
+        out += ["Projects with no detected license, a non-standard license, or unknown status. With no license, "
+                "default copyright applies, so reuse needs permission from the authors:", ""]
+        out += [f"- [{label}]({url}): {cls.lower()}" for label, url, cls in sorted(flagged)]
+        out.append("")
+    return out
 
 
 def fetch_org(o):
@@ -100,7 +170,8 @@ def render_papers(papers):
     """Peer-reviewed papers first, each followed by its preprint(s)."""
     parts = []
     for x in papers:
-        label = x["label"] + (" (preprint)" if x["kind"] == "preprint" else "")
+        suffix = {"preprint": " (preprint)", "software": " (software DOI)"}.get(x["kind"], "")
+        label = x["label"] + suffix
         parts.append(f"[{label}]({x['url']})")
     return "<br>".join(parts)
 
@@ -146,7 +217,7 @@ def main():
         "People, organizations and projects on GitHub and GitLab working on cryo-EM and cryo-ET methods.",
         "Edit `index.json`, then run `python update.py` to refresh stars and activity.",
         "",
-        "Papers link to the peer-reviewed publication and, where one exists, its preprint (bioRxiv / arXiv).",
+        "Papers link to the peer-reviewed publication and, where one exists, its preprint (bioRxiv / arXiv). Projects without a paper link their citable software DOI (Zenodo).",
         "",
         "Curated by [@kyledent](https://github.com/kyledent). Descriptions are the curator's summaries;",
         "corrections and additions are welcome via issue or pull request.",
@@ -169,12 +240,14 @@ def main():
             r["papers"] = render_papers(p.get("papers", []))
             projects.append((p["area"], r))
     for area in sorted({a for a, _ in projects}):
-        lines += [f"### {area}", "", "| Project | ★ | Last push | Description | Papers |", "|---|---|---|---|---|"]
+        lines += [f"### {area}", "", "| Project | ★ | Last push | License | Description | Papers |", "|---|---|---|---|---|---|"]
         for _, r in sorted((x for x in projects if x[0] == area), key=lambda x: -x[1]["stars"]):
             lines.append(
-                f"| [{r['label']}]({r['url']}) | {r['stars']} | {r['pushed']} | {cell(r['desc'])} | {r['papers']} |"
+                f"| [{r['label']}]({r['url']}) | {r['stars']} | {r['pushed']} | {render_license(r.get('license'))} | {cell(r['desc'])} | {r['papers']} |"
             )
         lines.append("")
+
+    lines += license_section(projects)
 
     lines += ["## People", ""]
     people = []
