@@ -1,0 +1,581 @@
+{
+ "org:github.com/3dem": {
+  "label": "3dem",
+  "repos": 21,
+  "url": "https://github.com/3dem"
+ },
+ "org:github.com/I2PC": {
+  "label": "I2PC",
+  "repos": 47,
+  "url": "https://github.com/I2PC"
+ },
+ "org:github.com/IsoNet-cryoET": {
+  "label": "IsoNet-cryoET",
+  "repos": 4,
+  "url": "https://github.com/IsoNet-cryoET"
+ },
+ "org:github.com/MPI-Dortmund": {
+  "label": "MPI-Dortmund",
+  "repos": 23,
+  "url": "https://github.com/MPI-Dortmund"
+ },
+ "org:github.com/SMLC-NYSBC": {
+  "label": "SMLC-NYSBC",
+  "repos": 8,
+  "url": "https://github.com/SMLC-NYSBC"
+ },
+ "org:github.com/StochasticAnalytics": {
+  "label": "StochasticAnalytics",
+  "repos": 13,
+  "url": "https://github.com/StochasticAnalytics"
+ },
+ "org:github.com/ccpem": {
+  "label": "ccpem",
+  "repos": 7,
+  "url": "https://github.com/ccpem"
+ },
+ "org:github.com/cianfrocco-lab": {
+  "label": "cianfrocco-lab",
+  "repos": 11,
+  "url": "https://github.com/cianfrocco-lab"
+ },
+ "org:github.com/copick": {
+  "label": "copick",
+  "repos": 21,
+  "url": "https://github.com/copick"
+ },
+ "org:github.com/cryoTUD": {
+  "label": "cryoTUD",
+  "repos": 13,
+  "url": "https://github.com/cryoTUD"
+ },
+ "org:github.com/cryoem-uoft": {
+  "label": "cryoem-uoft",
+  "repos": 5,
+  "url": "https://github.com/cryoem-uoft"
+ },
+ "org:github.com/directelectron": {
+  "label": "directelectron",
+  "repos": 12,
+  "url": "https://github.com/directelectron"
+ },
+ "org:github.com/leedsEM": {
+  "label": "leedsEM",
+  "repos": 1,
+  "url": "https://github.com/leedsEM"
+ },
+ "org:github.com/ml-struct-bio": {
+  "label": "ml-struct-bio",
+  "repos": 14,
+  "url": "https://github.com/ml-struct-bio"
+ },
+ "org:github.com/scipion-em": {
+  "label": "scipion-em",
+  "repos": 136,
+  "url": "https://github.com/scipion-em"
+ },
+ "org:github.com/teamtomo": {
+  "label": "teamtomo",
+  "repos": 60,
+  "url": "https://github.com/teamtomo"
+ },
+ "org:github.com/warpem": {
+  "label": "warpem",
+  "repos": 12,
+  "url": "https://github.com/warpem"
+ },
+ "org:github.com/wright-cemrc-projects": {
+  "label": "wright-cemrc-projects",
+  "repos": 10,
+  "url": "https://github.com/wright-cemrc-projects"
+ },
+ "org:gitlab.com/ccpem": {
+  "label": "ccpem (GitLab)",
+  "repos": 33,
+  "url": "https://gitlab.com/groups/ccpem"
+ },
+ "org:gitlab.com/topf-lab": {
+  "label": "topf-lab (GitLab)",
+  "repos": 15,
+  "url": "https://gitlab.com/groups/topf-lab"
+ },
+ "person:DavidLanders95": {
+  "company": null,
+  "html_url": "https://github.com/DavidLanders95",
+  "login": "DavidLanders95",
+  "name": "David-Landers"
+ },
+ "person:DustinMorado": {
+  "company": "Science for Life Laboratory (SciLifeLab)",
+  "html_url": "https://github.com/DustinMorado",
+  "login": "DustinMorado",
+  "name": "Dustin Morado"
+ },
+ "person:McHaillet": {
+  "company": "Delft University of Technology",
+  "html_url": "https://github.com/McHaillet",
+  "login": "McHaillet",
+  "name": "Marten Chaillet"
+ },
+ "person:alexjnoble": {
+  "company": null,
+  "html_url": "https://github.com/alexjnoble",
+  "login": "alexjnoble",
+  "name": null
+ },
+ "person:alisterburt": {
+  "company": null,
+  "html_url": "https://github.com/alisterburt",
+  "login": "alisterburt",
+  "name": "Alister Burt"
+ },
+ "person:asarnow": {
+  "company": "University of Washington",
+  "html_url": "https://github.com/asarnow",
+  "login": "asarnow",
+  "name": "Daniel Asarnow"
+ },
+ "person:attamatti": {
+  "company": "University of Leeds",
+  "html_url": "https://github.com/attamatti",
+  "login": "attamatti",
+  "name": "Matti"
+ },
+ "person:azazellochg": {
+  "company": "MRC LMB ",
+  "html_url": "https://github.com/azazellochg",
+  "login": "azazellochg",
+  "name": "Grigory Sharov"
+ },
+ "person:bforsbe": {
+  "company": null,
+  "html_url": "https://github.com/bforsbe",
+  "login": "bforsbe",
+  "name": "Björn Forsberg"
+ },
+ "person:biochem-fan": {
+  "company": null,
+  "html_url": "https://github.com/biochem-fan",
+  "login": "biochem-fan",
+  "name": "biochem_fan"
+ },
+ "person:delarosatrevin": {
+  "company": "St Jude Children's Research Hospital",
+  "html_url": "https://github.com/delarosatrevin",
+  "login": "delarosatrevin",
+  "name": "Jose Miguel de la Rosa Trevin"
+ },
+ "person:dtegunov": {
+  "company": null,
+  "html_url": "https://github.com/dtegunov",
+  "login": "dtegunov",
+  "name": "Dimitry Tegunov"
+ },
+ "person:eisfabian": {
+  "company": null,
+  "html_url": "https://github.com/eisfabian",
+  "login": "eisfabian",
+  "name": null
+ },
+ "person:hermankhfung": {
+  "company": null,
+  "html_url": "https://github.com/hermankhfung",
+  "login": "hermankhfung",
+  "name": "Herman Fung"
+ },
+ "person:johnrubinstein": {
+  "company": "The Hospital for Sick Children / University of Toronto",
+  "html_url": "https://github.com/johnrubinstein",
+  "login": "johnrubinstein",
+  "name": "John Rubinstein"
+ },
+ "person:martinschorb": {
+  "company": null,
+  "html_url": "https://github.com/martinschorb",
+  "login": "martinschorb",
+  "name": "Martin Schorb"
+ },
+ "person:maxewilkinson": {
+  "company": null,
+  "html_url": "https://github.com/maxewilkinson",
+  "login": "maxewilkinson",
+  "name": "Max Wilkinson"
+ },
+ "person:mcianfrocco": {
+  "company": "University of Michigan",
+  "html_url": "https://github.com/mcianfrocco",
+  "login": "mcianfrocco",
+  "name": "Michael A. Cianfrocco"
+ },
+ "person:mgflast": {
+  "company": "MRC LMB",
+  "html_url": "https://github.com/mgflast",
+  "login": "mgflast",
+  "name": "Mart So-Last"
+ },
+ "person:rdrighetto": {
+  "company": null,
+  "html_url": "https://github.com/rdrighetto",
+  "login": "rdrighetto",
+  "name": "Ricardo Righetto"
+ },
+ "person:scheres": {
+  "company": "MRC Laboratory of Molecular Biology",
+  "html_url": "https://github.com/scheres",
+  "login": "scheres",
+  "name": "Sjors Scheres"
+ },
+ "person:shahpnmlab": {
+  "company": null,
+  "html_url": "https://github.com/shahpnmlab",
+  "login": "shahpnmlab",
+  "name": "Pranav NM Shah"
+ },
+ "person:tbepler": {
+  "company": "MIT",
+  "html_url": "https://github.com/tbepler",
+  "login": "tbepler",
+  "name": "Tristan Bepler"
+ },
+ "person:turonova": {
+  "company": null,
+  "html_url": "https://github.com/turonova",
+  "login": "turonova",
+  "name": null
+ },
+ "person:xuchen66": {
+  "company": null,
+  "html_url": "https://github.com/xuchen66",
+  "login": "xuchen66",
+  "name": null
+ },
+ "project:github.com/3dem/DynaMight": {
+  "desc": "Tool for reconstruction and analysis of continuous heterogeneity of a cryo-EM dataset",
+  "label": "3dem/DynaMight",
+  "pushed": "2025-09-18",
+  "stars": 34,
+  "url": "https://github.com/3dem/DynaMight"
+ },
+ "project:github.com/3dem/model-angelo": {
+  "desc": "Automatic atomic model building program for cryo-EM maps",
+  "label": "3dem/model-angelo",
+  "pushed": "2026-12-15",
+  "stars": 179,
+  "url": "https://github.com/3dem/model-angelo"
+ },
+ "project:github.com/3dem/relion": {
+  "desc": "Image-processing software for cryo-electron microscopy",
+  "label": "3dem/relion",
+  "pushed": "2026-12-17",
+  "stars": 572,
+  "url": "https://github.com/3dem/relion"
+ },
+ "project:github.com/I2PC/xmipp3": {
+  "desc": "Xmipp is a suite of image processing programs, primarily aimed at single-particle 3D electron microscopy.",
+  "label": "I2PC/xmipp3",
+  "pushed": "2026-12-16",
+  "stars": 44,
+  "url": "https://github.com/I2PC/xmipp3"
+ },
+ "project:github.com/IsoNet-cryoET/IsoNet": {
+  "desc": "Self-supervised learning for isotropic cryoET reconstruction",
+  "label": "IsoNet-cryoET/IsoNet",
+  "pushed": "2024-12-29",
+  "stars": 92,
+  "url": "https://github.com/IsoNet-cryoET/IsoNet"
+ },
+ "project:github.com/IsoNet-cryoET/spIsoNet": {
+  "desc": "Overcoming the preferred orientation problem in cryoEM with self-supervised deep-learning",
+  "label": "IsoNet-cryoET/spIsoNet",
+  "pushed": "2026-11-30",
+  "stars": 39,
+  "url": "https://github.com/IsoNet-cryoET/spIsoNet"
+ },
+ "project:github.com/MPI-Dortmund/tomotwin-cryoet": {
+  "desc": "cryo-ET particle picking by representation and metric learning",
+  "label": "MPI-Dortmund/tomotwin-cryoet",
+  "pushed": "2025-11-24",
+  "stars": 48,
+  "url": "https://github.com/MPI-Dortmund/tomotwin-cryoet"
+ },
+ "project:github.com/SMLC-NYSBC/TARDIS": {
+  "desc": "Transformer And Rapid Dimensionless Instance Segmentation",
+  "label": "SMLC-NYSBC/TARDIS",
+  "pushed": "2026-12-06",
+  "stars": 25,
+  "url": "https://github.com/SMLC-NYSBC/TARDIS"
+ },
+ "project:github.com/SMLC-NYSBC/ptolemy": {
+  "desc": "Public release of Ptolemy package for automated targeting of Cryo-EM grids",
+  "label": "SMLC-NYSBC/ptolemy",
+  "pushed": "2025-03-09",
+  "stars": 18,
+  "url": "https://github.com/SMLC-NYSBC/ptolemy"
+ },
+ "project:github.com/StochasticAnalytics/emClarity": {
+  "desc": null,
+  "label": "StochasticAnalytics/emClarity",
+  "pushed": "2025-09-04",
+  "stars": 42,
+  "url": "https://github.com/StochasticAnalytics/emClarity"
+ },
+ "project:github.com/alexjnoble/VirtualIce": {
+  "desc": "Half-synthetic cryoEM micrograph generator that projects pdbs>mrcs onto existing buffer cryoEM micrographs",
+  "label": "alexjnoble/VirtualIce",
+  "pushed": "2024-10-25",
+  "stars": 20,
+  "url": "https://github.com/alexjnoble/VirtualIce"
+ },
+ "project:github.com/asarnow/pyem": {
+  "desc": "Python programs for electron microscopy",
+  "label": "asarnow/pyem",
+  "pushed": "2026-09-12",
+  "stars": 144,
+  "url": "https://github.com/asarnow/pyem"
+ },
+ "project:github.com/azazellochg/3DEM-conventions": {
+  "desc": "Conventions for 3DEM software packages",
+  "label": "azazellochg/3DEM-conventions",
+  "pushed": "2022-02-22",
+  "stars": 19,
+  "url": "https://github.com/azazellochg/3DEM-conventions"
+ },
+ "project:github.com/bforsbe/OccuPy": {
+  "desc": null,
+  "label": "bforsbe/OccuPy",
+  "pushed": "2026-01-23",
+  "stars": 20,
+  "url": "https://github.com/bforsbe/OccuPy"
+ },
+ "project:github.com/bpowell122/tomodrgn": {
+  "desc": "Neural networks to analyze structural heterogeneity in cryo-electron sub-tomograms",
+  "label": "bpowell122/tomodrgn",
+  "pushed": "2026-10-23",
+  "stars": 33,
+  "url": "https://github.com/bpowell122/tomodrgn"
+ },
+ "project:github.com/bytedance/cryostar": {
+  "desc": "Leveraging Structural Priors and Constraints for Cryo-EM Heterogeneous Reconstruction",
+  "label": "bytedance/cryostar",
+  "pushed": "2024-11-04",
+  "stars": 68,
+  "url": "https://github.com/bytedance/cryostar"
+ },
+ "project:github.com/ccpem/mrcfile": {
+  "desc": "A Python implementation of the MRC2014 file format",
+  "label": "ccpem/mrcfile",
+  "pushed": "2026-03-02",
+  "stars": 85,
+  "url": "https://github.com/ccpem/mrcfile"
+ },
+ "project:github.com/chanzuckerberg/cryoet-data-portal": {
+  "desc": "CryoET Data Portal",
+  "label": "chanzuckerberg/cryoet-data-portal",
+  "pushed": "2026-12-17",
+  "stars": 32,
+  "url": "https://github.com/chanzuckerberg/cryoet-data-portal"
+ },
+ "project:github.com/copick/copick": {
+  "desc": "Definitions for a collaborative cryoET annotation tool.",
+  "label": "copick/copick",
+  "pushed": "2026-12-12",
+  "stars": 35,
+  "url": "https://github.com/copick/copick"
+ },
+ "project:github.com/cryoTUD/locscale": {
+  "desc": null,
+  "label": "cryoTUD/locscale",
+  "pushed": "2026-11-22",
+  "stars": 8,
+  "url": "https://github.com/cryoTUD/locscale"
+ },
+ "project:github.com/cryoem-uoft/cryosparc-tools": {
+  "desc": "Python library that enables scripting access to CryoSPARC, a cryo-EM software package.",
+  "label": "cryoem-uoft/cryosparc-tools",
+  "pushed": "2026-12-15",
+  "stars": 52,
+  "url": "https://github.com/cryoem-uoft/cryosparc-tools"
+ },
+ "project:github.com/cryoem/eman2": {
+  "desc": "A scientific image processing software suite with a focus on CryoEM and CryoET",
+  "label": "cryoem/eman2",
+  "pushed": "2026-12-02",
+  "stars": 170,
+  "url": "https://github.com/cryoem/eman2"
+ },
+ "project:github.com/directelectron/deapi": {
+  "desc": "The python api for interacting with DE Mission Control Software",
+  "label": "directelectron/deapi",
+  "pushed": "2026-12-17",
+  "stars": 7,
+  "url": "https://github.com/directelectron/deapi"
+ },
+ "project:github.com/eisfabian/PACEtomo": {
+  "desc": "Parallel cryo electron tomography via beam image shift",
+  "label": "eisfabian/PACEtomo",
+  "pushed": "2026-12-04",
+  "stars": 46,
+  "url": "https://github.com/eisfabian/PACEtomo"
+ },
+ "project:github.com/eisfabian/SPACEtomo": {
+  "desc": "Smart Parallel Automated Cryo Electron tomography",
+  "label": "eisfabian/SPACEtomo",
+  "pushed": "2026-12-21",
+  "stars": 26,
+  "url": "https://github.com/eisfabian/SPACEtomo"
+ },
+ "project:github.com/mgflast/Ais": {
+  "desc": null,
+  "label": "mgflast/Ais",
+  "pushed": "2026-12-13",
+  "stars": 33,
+  "url": "https://github.com/mgflast/Ais"
+ },
+ "project:github.com/mgflast/easymode": {
+  "desc": null,
+  "label": "mgflast/easymode",
+  "pushed": "2026-12-11",
+  "stars": 50,
+  "url": "https://github.com/mgflast/easymode"
+ },
+ "project:github.com/michael-0brien/cryojax": {
+  "desc": "A cryo-electron microscopy image simulation library for building data analysis in JAX",
+  "label": "michael-0brien/cryojax",
+  "pushed": "2026-12-17",
+  "stars": 55,
+  "url": "https://github.com/michael-0brien/cryojax"
+ },
+ "project:github.com/ml-struct-bio/CryoBench": {
+  "desc": "Diverse and challenging datasets for the heterogeneity problem in cryo-EM",
+  "label": "ml-struct-bio/CryoBench",
+  "pushed": "2026-06-02",
+  "stars": 43,
+  "url": "https://github.com/ml-struct-bio/CryoBench"
+ },
+ "project:github.com/ml-struct-bio/cryodrgn": {
+  "desc": "Neural networks for cryo-EM reconstruction",
+  "label": "ml-struct-bio/cryodrgn",
+  "pushed": "2026-12-18",
+  "stars": 397,
+  "url": "https://github.com/ml-struct-bio/cryodrgn"
+ },
+ "project:github.com/ml-struct-bio/drgnai": {
+  "desc": null,
+  "label": "ml-struct-bio/drgnai",
+  "pushed": "2026-04-07",
+  "stars": 62,
+  "url": "https://github.com/ml-struct-bio/drgnai"
+ },
+ "project:github.com/pemsley/coot": {
+  "desc": "Software for macromolecular model-building",
+  "label": "pemsley/coot",
+  "pushed": "2026-12-19",
+  "stars": 176,
+  "url": "https://github.com/pemsley/coot"
+ },
+ "project:github.com/rsanchezgarc/deepEMhancer": {
+  "desc": "Deep learning for cryo-EM maps post-processing",
+  "label": "rsanchezgarc/deepEMhancer",
+  "pushed": "2026-09-25",
+  "stars": 62,
+  "url": "https://github.com/rsanchezgarc/deepEMhancer"
+ },
+ "project:github.com/scipion-em/scipion-app": {
+  "desc": "Base Scipion application that is based on pyworkflow and all extension plugins",
+  "label": "scipion-em/scipion-app",
+  "pushed": "2026-11-05",
+  "stars": 7,
+  "url": "https://github.com/scipion-em/scipion-app"
+ },
+ "project:github.com/tbepler/topaz": {
+  "desc": "Pipeline for particle picking in cryo-electron microscopy images using convolutional neural networks trained from positive and unlabeled examples. Also featuring micrograph and tomogram denoising with DNNs.",
+  "label": "tbepler/topaz",
+  "pushed": "2026-11-13",
+  "stars": 224,
+  "url": "https://github.com/tbepler/topaz"
+ },
+ "project:github.com/teamtomo/membrain-seg": {
+  "desc": "membrane segmentation in 3D for cryo-ET",
+  "label": "teamtomo/membrain-seg",
+  "pushed": "2026-07-20",
+  "stars": 95,
+  "url": "https://github.com/teamtomo/membrain-seg"
+ },
+ "project:github.com/teamtomo/teamtomo": {
+  "desc": "modular Python packages for cryo-EM and cryo-ET",
+  "label": "teamtomo/teamtomo",
+  "pushed": "2026-12-21",
+  "stars": 23,
+  "url": "https://github.com/teamtomo/teamtomo"
+ },
+ "project:github.com/turonova/novaCTF": {
+  "desc": "3D-CTF correction for cryo-electron tomography",
+  "label": "turonova/novaCTF",
+  "pushed": "2026-12-08",
+  "stars": 34,
+  "url": "https://github.com/turonova/novaCTF"
+ },
+ "project:github.com/warpem/warp": {
+  "desc": null,
+  "label": "warpem/warp",
+  "pushed": "2026-12-18",
+  "stars": 92,
+  "url": "https://github.com/warpem/warp"
+ },
+ "project:github.com/wright-cemrc-projects/cryoet-montage": {
+  "desc": "SerialEM, Python, and Unity Simulations for Cryo-Electron Tomography and Montage Tomography.",
+  "label": "wright-cemrc-projects/cryoet-montage",
+  "pushed": "2024-10-25",
+  "stars": 17,
+  "url": "https://github.com/wright-cemrc-projects/cryoet-montage"
+ },
+ "project:gitlab.com/ccpem/ccpem-pipeliner": {
+  "desc": "Python pipeliner for CCP-EM and RELION",
+  "label": "ccpem/ccpem-pipeliner (GitLab)",
+  "pushed": "2026-12-18",
+  "stars": 9,
+  "url": "https://gitlab.com/ccpem/ccpem-pipeliner"
+ },
+ "project:gitlab.com/ccpem/cryoef": {
+  "desc": "cryoEF is a command-line tool for analysing the orientation distribution of single-particle EM data according to the algorithm described in Naydenova and Russo, 2017",
+  "label": "ccpem/cryoef (GitLab)",
+  "pushed": "2019-12-03",
+  "stars": 0,
+  "url": "https://gitlab.com/ccpem/cryoef"
+ },
+ "project:gitlab.com/ccpem/emda": {
+  "desc": "EM map manipulation tools",
+  "label": "ccpem/emda (GitLab)",
+  "pushed": "2026-12-17",
+  "stars": 3,
+  "url": "https://gitlab.com/ccpem/emda"
+ },
+ "project:gitlab.com/deepet/faket": {
+  "desc": "FakET: Simulating Cryo-Electron Tomograms with Neural Style Transfer",
+  "label": "deepet/faket (GitLab)",
+  "pushed": "2025-08-12",
+  "stars": 0,
+  "url": "https://gitlab.com/deepet/faket"
+ },
+ "project:gitlab.com/gchojnowski/checkmysequence": {
+  "desc": "sequence assignment validation in MX and EM models",
+  "label": "gchojnowski/checkmysequence (GitLab)",
+  "pushed": "2026-10-14",
+  "stars": 1,
+  "url": "https://gitlab.com/gchojnowski/checkmysequence"
+ },
+ "project:gitlab.com/gchojnowski/doubleHelix": {
+  "desc": "sequence identification/assignment and base-pairing restraints for RNA/DNA models in EM and MX",
+  "label": "gchojnowski/doublehelix (GitLab)",
+  "pushed": "2026-08-18",
+  "stars": 0,
+  "url": "https://gitlab.com/gchojnowski/doublehelix"
+ },
+ "project:gitlab.com/topf-lab/tempy-reff": {
+  "desc": "",
+  "label": "topf-lab/tempy-reff (GitLab)",
+  "pushed": "2026-11-03",
+  "stars": 1,
+  "url": "https://gitlab.com/topf-lab/tempy-reff"
+ }
+}

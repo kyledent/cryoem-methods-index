@@ -8,17 +8,20 @@ from that GitLab instance; entries without one are on GitHub.
 """
 import json
 import subprocess
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).parent
+BLOCKED_HOSTS = set()
 
 
 def gh(path):
-    out = subprocess.run(["gh", "api", path], capture_output=True, text=True)
-    if out.returncode != 0:
+    out = subprocess.run(["gh", "api", path], capture_output=True, text=True, encoding="utf-8")
+    if out.returncode != 0 or not out.stdout:
         print(f"warning: could not fetch {path}")
         return None
     return json.loads(out.stdout)
@@ -26,13 +29,29 @@ def gh(path):
 
 def gitlab(host, path):
     url = f"https://{host}/api/v4/{path}"
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "cryoem-methods-index"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
-    except Exception:
-        print(f"warning: could not fetch {url}")
+    if host in BLOCKED_HOSTS:
         return None
+    err = None
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "cryoem-methods-index"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            err = e
+            retry_after = int(e.headers.get("Retry-After") or 0)
+            if e.code == 429 and retry_after > 60:
+                print(f"warning: {host} rate limit, retry after {retry_after}s; using cache for this run")
+                BLOCKED_HOSTS.add(host)
+                return None
+            if e.code == 404:
+                break
+            time.sleep(3 * (attempt + 1))
+        except Exception as e:
+            err = e
+            time.sleep(3 * (attempt + 1))
+    print(f"warning: could not fetch {url} ({err})")
+    return None
 
 
 def fetch_project(p):
@@ -77,17 +96,57 @@ def fetch_org(o):
     return {"label": u["login"], "url": u["html_url"], "repos": u.get("public_repos", "")}
 
 
+def render_papers(papers):
+    """Peer-reviewed papers first, each followed by its preprint(s)."""
+    parts = []
+    for x in papers:
+        label = x["label"] + (" (preprint)" if x["kind"] == "preprint" else "")
+        parts.append(f"[{label}]({x['url']})")
+    return "<br>".join(parts)
+
+
 def cell(text):
     return (text or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
+CACHE_FILE = HERE / "cache.json"
+
+
+def load_cache():
+    if CACHE_FILE.exists():
+        return json.loads(CACHE_FILE.read_text(encoding="utf-8"))
+    return {}
+
+
+def cached(cache, key, fetch):
+    """Fetch live data; on failure fall back to the last known value so rows never vanish."""
+    value = fetch()
+    if value:
+        cache[key] = value
+        return dict(value)
+    if key in cache:
+        print(f"note: using cached data for {key}")
+        return dict(cache[key])
+    return None
+
+
+def person_record(login):
+    u = gh(f"users/{login}")
+    if not u:
+        return None
+    return {"login": u["login"], "name": u.get("name"), "company": u.get("company"), "html_url": u["html_url"]}
+
+
 def main():
     index = json.loads((HERE / "index.json").read_text(encoding="utf-8"))
+    cache = load_cache()
     lines = [
         "# Cryo-EM methods development index",
         "",
         "People, organizations and projects on GitHub and GitLab working on cryo-EM and cryo-ET methods.",
         "Edit `index.json`, then run `python update.py` to refresh stars and activity.",
+        "",
+        "Papers link to the peer-reviewed publication and, where one exists, its preprint (bioRxiv / arXiv).",
         "",
         "Curated by [@kyledent](https://github.com/kyledent). Descriptions are the curator's summaries;",
         "corrections and additions are welcome via issue or pull request.",
@@ -100,21 +159,27 @@ def main():
 
     projects = []
     for p in index["projects"]:
-        r = fetch_project(p)
+        key = f"project:{p.get('host', 'github.com')}/{p['repo']}"
+        r = cached(cache, key, lambda: fetch_project(p))
         if r:
+            desc = r["desc"] or ""
+            if p.get("note"):
+                desc = f"{desc} — {p['note']}" if desc else p["note"]
+            r["desc"] = desc
+            r["papers"] = render_papers(p.get("papers", []))
             projects.append((p["area"], r))
     for area in sorted({a for a, _ in projects}):
-        lines += [f"### {area}", "", "| Project | ★ | Last push | Description |", "|---|---|---|---|"]
+        lines += [f"### {area}", "", "| Project | ★ | Last push | Description | Papers |", "|---|---|---|---|---|"]
         for _, r in sorted((x for x in projects if x[0] == area), key=lambda x: -x[1]["stars"]):
             lines.append(
-                f"| [{r['label']}]({r['url']}) | {r['stars']} | {r['pushed']} | {cell(r['desc'])} |"
+                f"| [{r['label']}]({r['url']}) | {r['stars']} | {r['pushed']} | {cell(r['desc'])} | {r['papers']} |"
             )
         lines.append("")
 
     lines += ["## People", ""]
     people = []
     for p in index["people"]:
-        u = gh(f"users/{p['login']}")
+        u = cached(cache, f"person:{p['login']}", lambda: person_record(p["login"]))
         if u:
             people.append((p, u))
     for area in sorted({p["area"] for p, _ in people}):
@@ -127,12 +192,13 @@ def main():
 
     lines += ["## Organizations", "", "| Organization | Repos | Focus |", "|---|---|---|"]
     for o in sorted(index["orgs"], key=lambda o: (o["login"].lower(), o.get("host", ""))):
-        u = fetch_org(o)
+        u = cached(cache, f"org:{o.get('host', 'github.com')}/{o['login']}", lambda: fetch_org(o))
         if u:
             lines.append(f"| [{u['label']}]({u['url']}) | {u['repos']} | {cell(o['note'])} |")
     lines.append("")
 
     (HERE / "README.md").write_text("\n".join(lines), encoding="utf-8")
+    CACHE_FILE.write_text(json.dumps(cache, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
     print("README.md written")
 
 
