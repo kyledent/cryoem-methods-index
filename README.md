@@ -17,6 +17,7 @@ _Last updated: 2026-12-21_
 | Project | ★ | Last push | License | Description | Papers |
 |---|---|---|---|---|---|
 | [IsoNet-cryoET/IsoNet](https://github.com/IsoNet-cryoET/IsoNet) | 92 | 2024-12-29 | MIT (permissive) | Self-supervised learning for isotropic cryoET reconstruction | [Nat Commun 2022](https://doi.org/10.1038/s41467-022-33957-8)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.07.17.452128) |
+| [SBC-Utrecht/PyTom](https://github.com/SBC-Utrecht/PyTom) | 46 | 2026-01-05 | GPL-2.0 (copyleft) ✔ | PyTom software for cryo-tomogram processing — Original PyTom toolbox. New template-matching work is in pytom-match-pick (FridoF/PyTom is a fork) | [J Struct Biol 2012](https://doi.org/10.1016/j.jsb.2011.12.003) |
 | [StochasticAnalytics/emClarity](https://github.com/StochasticAnalytics/emClarity) | 42 | 2025-09-04 | LGPL-3.0 (weak copyleft) |  | [Nat Methods 2018](https://doi.org/10.1038/s41592-018-0167-z)<br>[bioRxiv 2017 (preprint)](https://doi.org/10.1101/231605) |
 | [copick/copick](https://github.com/copick/copick) | 35 | 2026-12-12 | MIT (permissive) | Definitions for a collaborative cryoET annotation tool. | [Protein Sci 2026](https://doi.org/10.1002/pro.70578) |
 | [turonova/novaCTF](https://github.com/turonova/novaCTF) | 34 | 2026-12-08 | GPL-3.0 (copyleft) ✔ | 3D-CTF correction for cryo-electron tomography | [J Struct Biol 2017](https://doi.org/10.1016/j.jsb.2017.07.007) |
@@ -75,6 +76,7 @@ _Last updated: 2026-12-21_
 | Project | ★ | Last push | License | Description | Papers |
 |---|---|---|---|---|---|
 | [tbepler/topaz](https://github.com/tbepler/topaz) | 224 | 2026-11-13 | GPL-3.0 (copyleft) | Pipeline for particle picking in cryo-electron microscopy images using convolutional neural networks trained from positive and unlabeled examples. Also featuring micrograph and tomogram denoising with DNNs. | [Nat Methods 2019](https://doi.org/10.1038/s41592-019-0575-8)<br>[arXiv 2018 (preprint)](https://arxiv.org/abs/1803.08207)<br>[Nat Commun 2020](https://doi.org/10.1038/s41467-020-18952-1)<br>[bioRxiv 2019 (preprint)](https://doi.org/10.1101/838920) |
+| [SBC-Utrecht/pytom-match-pick](https://github.com/SBC-Utrecht/pytom-match-pick) | 65 | 2026-11-24 | GPL-2.0 (copyleft) | GPU-accelerated template matching for cryo-ET | [J Struct Biol X 2025](https://doi.org/10.1016/j.yjsbx.2025.100125)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.09.17.613497)<br>[Int J Mol Sci 2023](https://doi.org/10.3390/ijms241713375) |
 | [MPI-Dortmund/tomotwin-cryoet](https://github.com/MPI-Dortmund/tomotwin-cryoet) | 48 | 2025-11-24 | MPL-2.0 (weak copyleft) | cryo-ET particle picking by representation and metric learning | [Nat Methods 2023](https://doi.org/10.1038/s41592-023-01878-z)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.06.24.497279) |
 
 ### Post-processing
@@ -111,6 +113,7 @@ _Last updated: 2026-12-21_
 | [timothygrant80/cisTEM](https://github.com/timothygrant80/cisTEM) | 48 | 2026-11-17 | LicenseRef-Janelia-1.2 (permissive) ✔ | Official source; pre-compiled binaries at cistem.org | [eLife 2018](https://doi.org/10.7554/eLife.35383)<br>[bioRxiv 2018 (preprint)](https://doi.org/10.1101/257618) |
 | [I2PC/xmipp3](https://github.com/I2PC/xmipp3) | 44 | 2026-12-16 | GPL-3.0 (copyleft) | Xmipp is a suite of image processing programs, primarily aimed at single-particle 3D electron microscopy. | [J Struct Biol 2013](https://doi.org/10.1016/j.jsb.2013.09.015) |
 | [IsoNet-cryoET/spIsoNet](https://github.com/IsoNet-cryoET/spIsoNet) | 39 | 2026-11-30 | MIT (permissive) | Overcoming the preferred orientation problem in cryoEM with self-supervised deep-learning | [Nat Methods 2024](https://doi.org/10.1038/s41592-024-02505-1)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.04.11.588921) |
+| [SPHIRE (external)](https://sphire.mpg.de) | – | – | GPL-3.0 (copyleft) ✔ | Single-particle analysis suite (MPI Dortmund) — No separate repository: the source is the sphire/ directory of cryoem/eman2, and releases are combined SPHIRE/EMAN2/SPARX releases. TranSPHIRE is at MPI-Dortmund/transphire | [J Vis Exp 2017](https://doi.org/10.3791/55448) |
 
 ### Single particle / Cryo-ET
 
@@ -136,7 +139,7 @@ Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were che
 |---|---|
 | Permissive | 23 |
 | Weak copyleft | 4 |
-| Copyleft | 19 |
+| Copyleft | 22 |
 | Non-commercial | 1 |
 | Non-standard | 1 |
 | None | 2 |
@@ -149,7 +152,9 @@ Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were che
 | [3dem/DynaMight](https://github.com/3dem/DynaMight) | BSD-3-Clause | LICENSE is standard BSD 3-Clause text with a 'BSD License' heading that GitHub does not recognise. | 2026-12-21 |
 | [Dynamo (external)](https://www.dynamo-em.org) | UNKNOWN | No software licence stated on the Dynamo wiki; the CC BY-SA notice covers the wiki text only. Terms may be inside the download package, which was not checked. | 2026-12-21 |
 | [IMOD (external)](https://bio3d.colorado.edu/imod/) | GPL-2.0 | COPYRIGHT.txt: GPL-2.0, with the libraries written entirely in C/C++ under LGPL. Copyright Regents of the University of Colorado. | 2026-12-21 |
+| [SBC-Utrecht/PyTom](https://github.com/SBC-Utrecht/PyTom) | GPL-2.0 | LICENSE file is GPL v2. The README licence paragraph uses 'version 3 or later' wording but links to GPL-2.0, so the repo is internally inconsistent. | 2026-12-21 |
 | [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy) | CC-BY-NC-4.0 | No LICENSE file. The README states CC BY-NC 4.0, so no commercial use, and it is not an OSI open-source licence. | 2026-12-21 |
+| [SPHIRE (external)](https://sphire.mpg.de) | GPL-3.0 | Inconsistent: sphire/setup.py declares GPLv3, while source-file headers carry the joint BSD / GPL-2.0-or-later notice shared with EMAN2. Recorded the stricter GPL-3.0. | 2026-12-21 |
 | [cryoTUD/locscale](https://github.com/cryoTUD/locscale) | BSD-3-Clause | LICENSE is BSD 3-Clause with an added TU Delft copyright-disclaimer header. | 2026-12-21 |
 | [cryoem/eman2](https://github.com/cryoem/eman2) | BSD-3-Clause OR GPL-2.0-or-later | No LICENSE file. README and source headers state a joint BSD/GPL licence, but some dependencies are GPL-only, so BSD use is your responsibility. | 2026-12-21 |
 | [mastcu/SerialEM](https://github.com/mastcu/SerialEM) | MIT | Copyright.txt: the SerialEM program and its source are MIT. The SerialEMCCD plugin is GPL-2.0, and the microscope and camera plugins are not open source. | 2026-12-21 |

@@ -265,6 +265,14 @@
   "stars": "–",
   "url": "https://bio3d.colorado.edu/imod/"
  },
+ "project:external/SPHIRE": {
+  "desc": "Single-particle analysis suite (MPI Dortmund)",
+  "label": "SPHIRE (external)",
+  "license": "UNKNOWN",
+  "pushed": "–",
+  "stars": "–",
+  "url": "https://sphire.mpg.de"
+ },
  "project:github.com/3dem/DynaMight": {
   "desc": "Tool for reconstruction and analysis of continuous heterogeneity of a cryo-EM dataset",
   "label": "3dem/DynaMight",
@@ -320,6 +328,22 @@
   "pushed": "2025-11-24",
   "stars": 48,
   "url": "https://github.com/MPI-Dortmund/tomotwin-cryoet"
+ },
+ "project:github.com/SBC-Utrecht/PyTom": {
+  "desc": "PyTom software for cryo-tomogram processing",
+  "label": "SBC-Utrecht/PyTom",
+  "license": "GPL-2.0",
+  "pushed": "2026-01-05",
+  "stars": 46,
+  "url": "https://github.com/SBC-Utrecht/PyTom"
+ },
+ "project:github.com/SBC-Utrecht/pytom-match-pick": {
+  "desc": "GPU-accelerated template matching for cryo-ET",
+  "label": "SBC-Utrecht/pytom-match-pick",
+  "license": "GPL-2.0",
+  "pushed": "2026-11-24",
+  "stars": 65,
+  "url": "https://github.com/SBC-Utrecht/pytom-match-pick"
  },
  "project:github.com/SMLC-NYSBC/TARDIS": {
   "desc": "Transformer And Rapid Dimensionless Instance Segmentation",
