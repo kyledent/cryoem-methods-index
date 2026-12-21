@@ -156,7 +156,7 @@ _Last updated: 2026-12-21_
 |---|---|---|
 | [Daniel Asarnow (@asarnow)](https://github.com/asarnow) | University of Washington | pyem: conversion between cryoSPARC, RELION and others |
 | [Grigory Sharov (@azazellochg)](https://github.com/azazellochg) | MRC LMB | 3DEM conventions, MDCatch, RELION / SerialEM / EPU scripts |
-| [BjÃ¶rn Forsberg (@bforsbe)](https://github.com/bforsbe) |  | OccuPy: occupancy estimation and map modification |
+| [Björn Forsberg (@bforsbe)](https://github.com/bforsbe) |  | OccuPy: occupancy estimation and map modification |
 | [biochem_fan (@biochem-fan)](https://github.com/biochem-fan) |  | RELION developer; also serial crystallography tools |
 | [Sjors Scheres (@scheres)](https://github.com/scheres) | MRC Laboratory of Molecular Biology | RELION, ModelAngelo, DynaMight (via 3dem) |
 
