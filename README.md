@@ -68,7 +68,7 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 | [3dem/model-angelo](https://github.com/3dem/model-angelo) | 179 | 2026-12-15 | MIT (permissive) | Automatic atomic model building program for cryo-EM maps | [Nature 2024](https://doi.org/10.1038/s41586-024-07215-4)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.05.16.541002) |
 | [pemsley/coot](https://github.com/pemsley/coot) | 176 | 2026-12-19 | GPL-3.0 (copyleft) | Software for macromolecular model-building | [Acta Cryst D 2010](https://doi.org/10.1107/S0907444910007493) |
 | [gchojnowski/checkmysequence (GitLab)](https://gitlab.com/gchojnowski/checkmysequence) | 1 | 2026-10-14 | BSD-3-CLAUSE (permissive) | sequence assignment validation in MX and EM models | [Acta Cryst D 2022](https://doi.org/10.1107/S2059798322005009)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.01.04.474974) |
-| [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff) | 1 | 2026-11-03 | ⚠️ non-standard | TEMPy-REFF refinement. TEMPy 2 itself is distributed via PyPI as BioTEMPy (https://pypi.org/project/BioTEMPy/) | [Nat Commun 2024](https://doi.org/10.1038/s41467-023-44593-1)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.06.08.495259)<br>[Acta Cryst D 2021](https://doi.org/10.1107/S2059798320014928) |
+| [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff) | 1 | 2026-11-03 | ⚠️ LicenseRef-TEMPy-ReFF-Academic (non-commercial) ✔ | TEMPy-REFF refinement. TEMPy 2 itself is distributed via PyPI as BioTEMPy (https://pypi.org/project/BioTEMPy/) | [Nat Commun 2024](https://doi.org/10.1038/s41467-023-44593-1)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.06.08.495259)<br>[Acta Cryst D 2021](https://doi.org/10.1107/S2059798320014928) |
 | [gchojnowski/doublehelix (GitLab)](https://gitlab.com/gchojnowski/doublehelix) | 0 | 2026-08-18 | BSD-3-CLAUSE (permissive) | sequence identification/assignment and base-pairing restraints for RNA/DNA models in EM and MX | [Nucleic Acids Res 2023](https://doi.org/10.1093/nar/gkad553)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.02.17.528963) |
 
 ### Particle picking
@@ -103,7 +103,7 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 |---|---|---|---|---|---|
 | [michael-0brien/cryojax](https://github.com/michael-0brien/cryojax) | 55 | 2026-12-17 | AGPL-3.0 (copyleft) | A cryo-electron microscopy image simulation library for building data analysis in JAX | [Acta Cryst D 2026](https://doi.org/10.1107/S2059798326000550)<br>[bioRxiv 2025 (preprint)](https://doi.org/10.1101/2025.10.23.682564) |
 | [alexjnoble/VirtualIce](https://github.com/alexjnoble/VirtualIce) | 20 | 2024-10-25 | MIT (permissive) | Half-synthetic cryoEM micrograph generator that projects pdbs>mrcs onto existing buffer cryoEM micrographs | [bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.09.28.615520) |
-| [deepet/faket (GitLab)](https://gitlab.com/deepet/faket) | 0 | 2025-08-12 | ⚠️ none | FakET: Simulating Cryo-Electron Tomograms with Neural Style Transfer | [Structure 2025](https://doi.org/10.1016/j.str.2025.01.020)<br>[arXiv 2023 (preprint)](https://arxiv.org/abs/2304.02011) |
+| [deepet/faket (GitLab)](https://gitlab.com/deepet/faket) | 0 | 2025-08-12 | ⚠️ none ✔ | FakET: Simulating Cryo-Electron Tomograms with Neural Style Transfer | [Structure 2025](https://doi.org/10.1016/j.str.2025.01.020)<br>[arXiv 2023 (preprint)](https://arxiv.org/abs/2304.02011) |
 
 ### Single particle
 
@@ -140,8 +140,7 @@ Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were che
 | Permissive | 24 |
 | Weak copyleft | 4 |
 | Copyleft | 22 |
-| Non-commercial | 1 |
-| Non-standard | 1 |
+| Non-commercial | 2 |
 | None | 2 |
 
 ### Hand-reviewed
@@ -156,20 +155,15 @@ Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were che
 | [SPHIRE (external)](https://sphire.mpg.de) | GPL-3.0 | Inconsistent: sphire/setup.py declares GPLv3, while source-file headers carry the joint BSD / GPL-2.0-or-later notice shared with EMAN2. Recorded the stricter GPL-3.0. | 2026-12-21 |
 | [cryoTUD/locscale](https://github.com/cryoTUD/locscale) | BSD-3-Clause | LICENSE is BSD 3-Clause with an added TU Delft copyright-disclaimer header. | 2026-12-21 |
 | [cryoem/eman2](https://github.com/cryoem/eman2) | BSD-3-Clause OR GPL-2.0-or-later | No LICENSE file. README and source headers state a joint BSD/GPL licence, but some dependencies are GPL-only, so BSD use is your responsibility. | 2026-12-21 |
+| [deepet/faket (GitLab)](https://gitlab.com/deepet/faket) | NONE | Confirmed: no licence file in the repo root and no licence statement in readme.md. Default copyright applies. | 2026-12-21 |
 | [mastcu/SerialEM](https://github.com/mastcu/SerialEM) | MIT | Copyright.txt: the SerialEM program and its source are MIT. The SerialEMCCD plugin is GPL-2.0, and the microscope and camera plugins are not open source. | 2026-12-21 |
 | [mgflast/Ais](https://github.com/mgflast/Ais) | GPL-3.0 | Licence file is at Ais/LICENSE.txt, not the repo root (its header names 'Pom', the author's other project). | 2026-12-21 |
 | [mgflast/easymode](https://github.com/mgflast/easymode) | GPL-3.0-or-later | LICENSE.txt is GPL v3 behind a custom preamble; pyproject declares GPL-3.0-or-later. | 2026-12-21 |
 | [ml-struct-bio/CryoBench](https://github.com/ml-struct-bio/CryoBench) | NONE | Confirmed: no licence anywhere in the repo or README. Default copyright applies. | 2026-12-21 |
 | [teamtomo/membrain-seg](https://github.com/teamtomo/membrain-seg) | BSD-3-Clause | LICENSE is standard BSD 3-Clause text with a 'BSD License' heading. | 2026-12-21 |
 | [timothygrant80/cisTEM](https://github.com/timothygrant80/cisTEM) | LicenseRef-Janelia-1.2 | COPYING: Janelia Research Campus Software License 1.2, BSD-3-style permissive terms (HHMI). | 2026-12-21 |
+| [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff) | LicenseRef-TEMPy-ReFF-Academic | LICENCE.md: custom licence, (c) Leibniz Institute of Virology. Free for academic and not-for-profit research and teaching; commercial use needs a separate paid licence from the authors. Third-party licences are in licences/. | 2026-12-21 |
 | [turonova/novaCTF](https://github.com/turonova/novaCTF) | GPL-3.0 | No LICENSE file; the README states GPL v3. | 2026-12-21 |
-
-### Awaiting review
-
-No license detected, a non-standard license, or unknown status. With no license, default copyright applies, so reuse needs permission from the authors:
-
-- [deepet/faket (GitLab)](https://gitlab.com/deepet/faket): none
-- [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff): non-standard
 
 ## People
 
@@ -244,7 +238,7 @@ No license detected, a non-standard license, or unknown status. With no license,
 |---|---|---|
 | [3dem](https://github.com/3dem) | 21 | RELION and MRC LMB projects |
 | [ccpem](https://github.com/ccpem) | 7 | CCP-EM on GitHub: mrcfile, affinity-vae, empiarreader |
-| [ccpem (GitLab)](https://gitlab.com/groups/ccpem) | 33 | CCP-EM main development: pipeliner, EMDA, cryoEF |
+| [ccpem (GitLab)](https://gitlab.com/groups/ccpem) |  | CCP-EM main development: pipeliner, EMDA, cryoEF |
 | [cianfrocco-lab](https://github.com/cianfrocco-lab) | 11 | Cloud and automated processing |
 | [copick](https://github.com/copick) | 21 | Collaborative cryo-ET annotation |
 | [cryoem-uoft](https://github.com/cryoem-uoft) | 5 | cryoSPARC tools |
