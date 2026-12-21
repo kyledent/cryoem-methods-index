@@ -572,6 +572,7 @@
  "project:gitlab.com/ccpem/ccpem-pipeliner": {
   "desc": "Python pipeliner for CCP-EM and RELION",
   "label": "ccpem/ccpem-pipeliner (GitLab)",
+  "license": "MPL-2.0",
   "pushed": "2026-12-18",
   "stars": 9,
   "url": "https://gitlab.com/ccpem/ccpem-pipeliner"
@@ -579,6 +580,7 @@
  "project:gitlab.com/ccpem/cryoef": {
   "desc": "cryoEF is a command-line tool for analysing the orientation distribution of single-particle EM data according to the algorithm described in Naydenova and Russo, 2017",
   "label": "ccpem/cryoef (GitLab)",
+  "license": "MIT",
   "pushed": "2019-12-03",
   "stars": 0,
   "url": "https://gitlab.com/ccpem/cryoef"
@@ -586,6 +588,7 @@
  "project:gitlab.com/ccpem/emda": {
   "desc": "EM map manipulation tools",
   "label": "ccpem/emda (GitLab)",
+  "license": "MPL-2.0",
   "pushed": "2026-12-17",
   "stars": 3,
   "url": "https://gitlab.com/ccpem/emda"
@@ -593,6 +596,7 @@
  "project:gitlab.com/deepet/faket": {
   "desc": "FakET: Simulating Cryo-Electron Tomograms with Neural Style Transfer",
   "label": "deepet/faket (GitLab)",
+  "license": "NONE",
   "pushed": "2025-08-12",
   "stars": 0,
   "url": "https://gitlab.com/deepet/faket"
@@ -600,6 +604,7 @@
  "project:gitlab.com/gchojnowski/checkmysequence": {
   "desc": "sequence assignment validation in MX and EM models",
   "label": "gchojnowski/checkmysequence (GitLab)",
+  "license": "BSD-3-CLAUSE",
   "pushed": "2026-10-14",
   "stars": 1,
   "url": "https://gitlab.com/gchojnowski/checkmysequence"
@@ -607,6 +612,7 @@
  "project:gitlab.com/gchojnowski/doubleHelix": {
   "desc": "sequence identification/assignment and base-pairing restraints for RNA/DNA models in EM and MX",
   "label": "gchojnowski/doublehelix (GitLab)",
+  "license": "BSD-3-CLAUSE",
   "pushed": "2026-08-18",
   "stars": 0,
   "url": "https://gitlab.com/gchojnowski/doublehelix"
@@ -614,6 +620,7 @@
  "project:gitlab.com/topf-lab/tempy-reff": {
   "desc": null,
   "label": "topf-lab/tempy-reff (GitLab)",
+  "license": "NOASSERTION",
   "pushed": "2026-11-03",
   "stars": 1,
   "url": "https://gitlab.com/topf-lab/tempy-reff"

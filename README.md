@@ -37,7 +37,7 @@ _Last updated: 2026-12-21_
 | [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy) | 18 | 2025-03-09 | ⚠️ none | Public release of Ptolemy package for automated targeting of Cryo-EM grids | [IUCrJ 2023](https://doi.org/10.1107/S2052252522010612)<br>[arXiv 2021 (preprint)](https://arxiv.org/abs/2112.01534) |
 | [wright-cemrc-projects/cryoet-montage](https://github.com/wright-cemrc-projects/cryoet-montage) | 17 | 2024-10-25 | MIT (permissive) | SerialEM, Python, and Unity Simulations for Cryo-Electron Tomography and Montage Tomography. | [J Struct Biol 2022](https://doi.org/10.1016/j.jsb.2022.107860)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.11.02.466666) |
 | [directelectron/deapi](https://github.com/directelectron/deapi) | 7 | 2026-12-17 | MIT (permissive) | The python api for interacting with DE Mission Control Software |  |
-| [ccpem/cryoef (GitLab)](https://gitlab.com/ccpem/cryoef) | 0 | 2019-12-03 | ? | cryoEF is a command-line tool for analysing the orientation distribution of single-particle EM data according to the algorithm described in Naydenova and Russo, 2017 | [Nat Commun 2017](https://doi.org/10.1038/s41467-017-00782-3) |
+| [ccpem/cryoef (GitLab)](https://gitlab.com/ccpem/cryoef) | 0 | 2019-12-03 | MIT (permissive) | cryoEF is a command-line tool for analysing the orientation distribution of single-particle EM data according to the algorithm described in Naydenova and Russo, 2017 | [Nat Commun 2017](https://doi.org/10.1038/s41467-017-00782-3) |
 
 ### File formats
 
@@ -63,9 +63,9 @@ _Last updated: 2026-12-21_
 |---|---|---|---|---|---|
 | [3dem/model-angelo](https://github.com/3dem/model-angelo) | 179 | 2026-12-15 | MIT (permissive) | Automatic atomic model building program for cryo-EM maps | [Nature 2024](https://doi.org/10.1038/s41586-024-07215-4)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.05.16.541002) |
 | [pemsley/coot](https://github.com/pemsley/coot) | 176 | 2026-12-19 | GPL-3.0 (copyleft) | Software for macromolecular model-building | [Acta Cryst D 2010](https://doi.org/10.1107/S0907444910007493) |
-| [gchojnowski/checkmysequence (GitLab)](https://gitlab.com/gchojnowski/checkmysequence) | 1 | 2026-10-14 | ? | sequence assignment validation in MX and EM models | [Acta Cryst D 2022](https://doi.org/10.1107/S2059798322005009)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.01.04.474974) |
-| [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff) | 1 | 2026-11-03 | ? | TEMPy-REFF refinement. TEMPy 2 itself is distributed via PyPI as BioTEMPy (https://pypi.org/project/BioTEMPy/) | [Nat Commun 2024](https://doi.org/10.1038/s41467-023-44593-1)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.06.08.495259)<br>[Acta Cryst D 2021](https://doi.org/10.1107/S2059798320014928) |
-| [gchojnowski/doublehelix (GitLab)](https://gitlab.com/gchojnowski/doublehelix) | 0 | 2026-08-18 | ? | sequence identification/assignment and base-pairing restraints for RNA/DNA models in EM and MX | [Nucleic Acids Res 2023](https://doi.org/10.1093/nar/gkad553)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.02.17.528963) |
+| [gchojnowski/checkmysequence (GitLab)](https://gitlab.com/gchojnowski/checkmysequence) | 1 | 2026-10-14 | BSD-3-CLAUSE (permissive) | sequence assignment validation in MX and EM models | [Acta Cryst D 2022](https://doi.org/10.1107/S2059798322005009)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.01.04.474974) |
+| [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff) | 1 | 2026-11-03 | ⚠️ non-standard | TEMPy-REFF refinement. TEMPy 2 itself is distributed via PyPI as BioTEMPy (https://pypi.org/project/BioTEMPy/) | [Nat Commun 2024](https://doi.org/10.1038/s41467-023-44593-1)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.06.08.495259)<br>[Acta Cryst D 2021](https://doi.org/10.1107/S2059798320014928) |
+| [gchojnowski/doublehelix (GitLab)](https://gitlab.com/gchojnowski/doublehelix) | 0 | 2026-08-18 | BSD-3-CLAUSE (permissive) | sequence identification/assignment and base-pairing restraints for RNA/DNA models in EM and MX | [Nucleic Acids Res 2023](https://doi.org/10.1093/nar/gkad553)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.02.17.528963) |
 
 ### Particle picking
 
@@ -81,7 +81,7 @@ _Last updated: 2026-12-21_
 | [rsanchezgarc/deepEMhancer](https://github.com/rsanchezgarc/deepEMhancer) | 62 | 2026-09-25 | Apache-2.0 (permissive) | Deep learning for cryo-EM maps post-processing | [Commun Biol 2021](https://doi.org/10.1038/s42003-021-02399-1)<br>[bioRxiv 2020 (preprint)](https://doi.org/10.1101/2020.06.12.148296) |
 | [bforsbe/OccuPy](https://github.com/bforsbe/OccuPy) | 20 | 2026-01-23 | GPL-3.0 (copyleft) |  | [Nat Commun 2023](https://doi.org/10.1038/s41467-023-41478-1)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.01.18.524529) |
 | [cryoTUD/locscale](https://github.com/cryoTUD/locscale) | 8 | 2026-11-22 | ⚠️ non-standard | LocScale / LocScale-2.0 local map sharpening | [eLife 2017](https://doi.org/10.7554/eLife.27131)<br>[bioRxiv 2017 (preprint)](https://doi.org/10.1101/121913)<br>[Nat Commun 2026](https://doi.org/10.1038/s41467-026-75327-8)<br>[bioRxiv 2025 (preprint)](https://doi.org/10.1101/2025.09.11.674726) |
-| [ccpem/emda (GitLab)](https://gitlab.com/ccpem/emda) | 3 | 2026-12-17 | ? | EM map manipulation tools | [J Struct Biol 2022](https://doi.org/10.1016/j.jsb.2021.107826)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.07.26.453750) |
+| [ccpem/emda (GitLab)](https://gitlab.com/ccpem/emda) | 3 | 2026-12-17 | MPL-2.0 (weak copyleft) | EM map manipulation tools | [J Struct Biol 2022](https://doi.org/10.1016/j.jsb.2021.107826)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.07.26.453750) |
 
 ### Segmentation
 
@@ -98,7 +98,7 @@ _Last updated: 2026-12-21_
 |---|---|---|---|---|---|
 | [michael-0brien/cryojax](https://github.com/michael-0brien/cryojax) | 55 | 2026-12-17 | AGPL-3.0 (copyleft) | A cryo-electron microscopy image simulation library for building data analysis in JAX | [Acta Cryst D 2026](https://doi.org/10.1107/S2059798326000550)<br>[bioRxiv 2025 (preprint)](https://doi.org/10.1101/2025.10.23.682564) |
 | [alexjnoble/VirtualIce](https://github.com/alexjnoble/VirtualIce) | 20 | 2024-10-25 | MIT (permissive) | Half-synthetic cryoEM micrograph generator that projects pdbs>mrcs onto existing buffer cryoEM micrographs | [bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.09.28.615520) |
-| [deepet/faket (GitLab)](https://gitlab.com/deepet/faket) | 0 | 2025-08-12 | ? | FakET: Simulating Cryo-Electron Tomograms with Neural Style Transfer | [Structure 2025](https://doi.org/10.1016/j.str.2025.01.020)<br>[arXiv 2023 (preprint)](https://arxiv.org/abs/2304.02011) |
+| [deepet/faket (GitLab)](https://gitlab.com/deepet/faket) | 0 | 2025-08-12 | ⚠️ none | FakET: Simulating Cryo-Electron Tomograms with Neural Style Transfer | [Structure 2025](https://doi.org/10.1016/j.str.2025.01.020)<br>[arXiv 2023 (preprint)](https://arxiv.org/abs/2304.02011) |
 
 ### Single particle
 
@@ -121,7 +121,7 @@ _Last updated: 2026-12-21_
 |---|---|---|---|---|---|
 | [asarnow/pyem](https://github.com/asarnow/pyem) | 144 | 2026-09-12 | GPL-3.0 (copyleft) | Python programs for electron microscopy | [Zenodo 2019 (software DOI)](https://doi.org/10.5281/zenodo.3576630) |
 | [cryoem-uoft/cryosparc-tools](https://github.com/cryoem-uoft/cryosparc-tools) | 52 | 2026-12-15 | BSD-3-Clause (permissive) | Python library that enables scripting access to CryoSPARC, a cryo-EM software package. | [Nat Methods 2017](https://doi.org/10.1038/nmeth.4169) |
-| [ccpem/ccpem-pipeliner (GitLab)](https://gitlab.com/ccpem/ccpem-pipeliner) | 9 | 2026-12-18 | ? | Python pipeliner for CCP-EM and RELION | [Acta Cryst D 2017 (CCP-EM suite)](https://doi.org/10.1107/S2059798317007859) |
+| [ccpem/ccpem-pipeliner (GitLab)](https://gitlab.com/ccpem/ccpem-pipeliner) | 9 | 2026-12-18 | MPL-2.0 (weak copyleft) | Python pipeliner for CCP-EM and RELION | [Acta Cryst D 2017 (CCP-EM suite)](https://doi.org/10.1107/S2059798317007859) |
 | [scipion-em/scipion-app](https://github.com/scipion-em/scipion-app) | 7 | 2026-11-05 | GPL-3.0 (copyleft) | Base Scipion application that is based on pyworkflow and all extension plugins | [J Struct Biol 2016](https://doi.org/10.1016/j.jsb.2016.04.010) |
 
 ## License analysis
@@ -130,30 +130,24 @@ Licenses as detected by the GitHub and GitLab APIs. Check the repository before 
 
 | Class | Projects |
 |---|---|
-| Permissive | 14 |
-| Weak copyleft | 2 |
+| Permissive | 17 |
+| Weak copyleft | 4 |
 | Copyleft | 15 |
-| Non-standard | 4 |
-| None | 5 |
-| Unknown | 7 |
+| Non-standard | 5 |
+| None | 6 |
 
 Projects with no detected license, a non-standard license, or unknown status. With no license, default copyright applies, so reuse needs permission from the authors:
 
 - [3dem/DynaMight](https://github.com/3dem/DynaMight): non-standard
 - [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy): none
-- [ccpem/ccpem-pipeliner (GitLab)](https://gitlab.com/ccpem/ccpem-pipeliner): unknown
-- [ccpem/cryoef (GitLab)](https://gitlab.com/ccpem/cryoef): unknown
-- [ccpem/emda (GitLab)](https://gitlab.com/ccpem/emda): unknown
 - [cryoTUD/locscale](https://github.com/cryoTUD/locscale): non-standard
 - [cryoem/eman2](https://github.com/cryoem/eman2): none
-- [deepet/faket (GitLab)](https://gitlab.com/deepet/faket): unknown
-- [gchojnowski/checkmysequence (GitLab)](https://gitlab.com/gchojnowski/checkmysequence): unknown
-- [gchojnowski/doublehelix (GitLab)](https://gitlab.com/gchojnowski/doublehelix): unknown
+- [deepet/faket (GitLab)](https://gitlab.com/deepet/faket): none
 - [mgflast/Ais](https://github.com/mgflast/Ais): none
 - [mgflast/easymode](https://github.com/mgflast/easymode): non-standard
 - [ml-struct-bio/CryoBench](https://github.com/ml-struct-bio/CryoBench): none
 - [teamtomo/membrain-seg](https://github.com/teamtomo/membrain-seg): non-standard
-- [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff): unknown
+- [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff): non-standard
 - [turonova/novaCTF](https://github.com/turonova/novaCTF): none
 
 ## People
