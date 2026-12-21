@@ -57,6 +57,9 @@ def gitlab(host, path):
 def fetch_project(p):
     """Return a host-neutral record for a project entry, or None."""
     host = p.get("host")
+    if host == "external":  # hosted outside GitHub/GitLab: static entry, no live stats
+        return {"label": f"{p['repo']} (external)", "url": p["url"], "stars": "–", "pushed": "–",
+                "desc": p.get("desc", ""), "license": "UNKNOWN"}
     if host:
         d = gitlab(host, "projects/" + urllib.parse.quote(p["repo"], safe="") + "?license=true")
         if not d:
@@ -84,7 +87,7 @@ def fetch_project(p):
 
 # --- License analysis -------------------------------------------------------
 
-PERMISSIVE = {"MIT", "BSD-2-CLAUSE", "BSD-3-CLAUSE", "APACHE-2.0", "ISC", "UNLICENSE", "0BSD",
+PERMISSIVE = {"LICENSEREF-JANELIA-1.2", "MIT", "BSD-2-CLAUSE", "BSD-3-CLAUSE", "APACHE-2.0", "ISC", "UNLICENSE", "0BSD",
               "ZLIB", "BSL-1.0", "MIT-0", "CC0-1.0", "PSF-2.0"}
 NON_COMMERCIAL = {"CC-BY-NC-4.0", "CC-BY-NC-SA-4.0", "CC-BY-NC-ND-4.0"}
 WEAK_COPYLEFT = {"LGPL-2.1", "LGPL-3.0", "LGPL-2.1-ONLY", "LGPL-3.0-ONLY", "LGPL-2.1-OR-LATER",
@@ -141,7 +144,7 @@ def render_license(spdx, reviewed=False):
     if cls == "Non-standard":
         return "⚠️ non-standard"
     if cls == "Unknown":
-        return "?"
+        return f"? not stated{mark}"
     return f"{spdx} ({cls.lower()}){mark}"
 
 
@@ -269,7 +272,7 @@ def main():
             projects.append((p["area"], r))
     for area in sorted({a for a, _ in projects}):
         lines += [f"### {area}", "", "| Project | ★ | Last push | License | Description | Papers |", "|---|---|---|---|---|---|"]
-        for _, r in sorted((x for x in projects if x[0] == area), key=lambda x: -x[1]["stars"]):
+        for _, r in sorted((x for x in projects if x[0] == area), key=lambda x: -x[1]["stars"] if isinstance(x[1]["stars"], int) else 1):
             lines.append(
                 f"| [{r['label']}]({r['url']}) | {r['stars']} | {r['pushed']} | {render_license(effective_license(r), bool(r.get('license_review')))} | {cell(r['desc'])} | {r['papers']} |"
             )

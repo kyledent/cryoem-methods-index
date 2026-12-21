@@ -960,6 +960,90 @@
         "note": "Licence file is at Ais/LICENSE.txt, not the repo root (its header names 'Pom', the author's other project).",
         "reviewed": "2026-12-21"
       }
+    },
+    {
+      "repo": "mastcu/SerialEM",
+      "area": "Data collection",
+      "note": "Official source (also a Mercurial mirror at bio3d.colorado.edu)",
+      "papers": [
+        {
+          "kind": "paper",
+          "label": "J Struct Biol 2005",
+          "url": "https://doi.org/10.1016/j.jsb.2005.07.007"
+        }
+      ],
+      "license_review": {
+        "spdx": "MIT",
+        "reviewed": "2026-12-21",
+        "note": "Copyright.txt: the SerialEM program and its source are MIT. The SerialEMCCD plugin is GPL-2.0, and the microscope and camera plugins are not open source."
+      }
+    },
+    {
+      "repo": "timothygrant80/cisTEM",
+      "area": "Single particle",
+      "note": "Official source; pre-compiled binaries at cistem.org",
+      "papers": [
+        {
+          "kind": "paper",
+          "label": "eLife 2018",
+          "url": "https://doi.org/10.7554/eLife.35383"
+        },
+        {
+          "kind": "preprint",
+          "label": "bioRxiv 2018",
+          "url": "https://doi.org/10.1101/257618"
+        }
+      ],
+      "license_review": {
+        "spdx": "LicenseRef-Janelia-1.2",
+        "reviewed": "2026-12-21",
+        "note": "COPYING: Janelia Research Campus Software License 1.2, BSD-3-style permissive terms (HHMI)."
+      }
+    },
+    {
+      "repo": "IMOD",
+      "host": "external",
+      "url": "https://bio3d.colorado.edu/imod/",
+      "area": "Cryo-ET",
+      "desc": "Tomographic reconstruction, modelling and visualisation",
+      "note": "Not on GitHub/GitLab: Mercurial repo at bio3d.colorado.edu/imod/nightlyBuilds/IMOD (see bio3d.colorado.edu/imod/source.html)",
+      "papers": [
+        {
+          "kind": "paper",
+          "label": "J Struct Biol 1996",
+          "url": "https://doi.org/10.1006/jsbi.1996.0013"
+        }
+      ],
+      "license_review": {
+        "spdx": "GPL-2.0",
+        "reviewed": "2026-12-21",
+        "note": "COPYRIGHT.txt: GPL-2.0, with the libraries written entirely in C/C++ under LGPL. Copyright Regents of the University of Colorado."
+      }
+    },
+    {
+      "repo": "Dynamo",
+      "host": "external",
+      "url": "https://www.dynamo-em.org",
+      "area": "Cryo-ET",
+      "desc": "Subtomogram averaging (MATLAB and standalone)",
+      "note": "No public code repository: tar packages (MATLAB version + standalone with MCR) via Google Drive links on the Dynamo wiki Downloads page",
+      "papers": [
+        {
+          "kind": "paper",
+          "label": "J Struct Biol 2012",
+          "url": "https://doi.org/10.1016/j.jsb.2011.12.017"
+        },
+        {
+          "kind": "paper",
+          "label": "Acta Cryst D 2017",
+          "url": "https://doi.org/10.1107/S2059798317003369"
+        }
+      ],
+      "license_review": {
+        "spdx": "UNKNOWN",
+        "reviewed": "2026-12-21",
+        "note": "No software licence stated on the Dynamo wiki; the CC BY-SA notice covers the wiki text only. Terms may be inside the download package, which was not checked."
+      }
     }
   ]
 }
