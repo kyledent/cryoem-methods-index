@@ -270,7 +270,7 @@ def main():
         key = f"project:{p.get('host', 'github.com')}/{p['repo']}"
         r = cached(cache, key, lambda: fetch_project(p))
         if r:
-            desc = r["desc"] or ""
+            desc = r["desc"] or p.get("desc") or ""
             if p.get("note"):
                 desc = f"{desc} — {p['note']}" if desc else p["note"]
             r["desc"] = desc

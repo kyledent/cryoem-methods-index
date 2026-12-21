@@ -91,7 +91,7 @@
  },
  "org:gitlab.com/ccpem": {
   "label": "ccpem (GitLab)",
-  "repos": "",
+  "repos": 33,
   "url": "https://gitlab.com/groups/ccpem"
  },
  "org:gitlab.com/topf-lab": {
@@ -301,7 +301,7 @@
   "desc": "Xmipp is a suite of image processing programs, primarily aimed at single-particle 3D electron microscopy.",
   "label": "I2PC/xmipp3",
   "license": "GPL-3.0",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-21",
   "stars": 44,
   "url": "https://github.com/I2PC/xmipp3"
  },
@@ -445,7 +445,7 @@
   "desc": null,
   "label": "cryoTUD/locscale",
   "license": "NOASSERTION",
-  "pushed": "2026-11-22",
+  "pushed": "2026-12-21",
   "stars": 8,
   "url": "https://github.com/cryoTUD/locscale"
  },
@@ -609,6 +609,54 @@
   "stars": 34,
   "url": "https://github.com/turonova/novaCTF"
  },
+ "project:github.com/warpem/euler-hunt": {
+  "desc": null,
+  "label": "warpem/euler-hunt",
+  "license": "BSD-3-Clause",
+  "pushed": "2026-02-16",
+  "stars": 2,
+  "url": "https://github.com/warpem/euler-hunt"
+ },
+ "project:github.com/warpem/miss-alignment": {
+  "desc": "learns to improve tilt-series alignment by making it worse",
+  "label": "warpem/miss-alignment",
+  "license": "BSD-3-Clause",
+  "pushed": "2026-11-24",
+  "stars": 43,
+  "url": "https://github.com/warpem/miss-alignment"
+ },
+ "project:github.com/warpem/mrc-parser": {
+  "desc": null,
+  "label": "warpem/mrc-parser",
+  "license": "BSD-3-Clause",
+  "pushed": "2026-02-14",
+  "stars": 0,
+  "url": "https://github.com/warpem/mrc-parser"
+ },
+ "project:github.com/warpem/relay": {
+  "desc": null,
+  "label": "warpem/relay",
+  "license": "MIT",
+  "pushed": "2026-12-19",
+  "stars": 13,
+  "url": "https://github.com/warpem/relay"
+ },
+ "project:github.com/warpem/relay-mcp": {
+  "desc": "Claude Code plugin for the Relay cryo-EM workflow platform",
+  "label": "warpem/relay-mcp",
+  "license": "NONE",
+  "pushed": "2026-07-04",
+  "stars": 0,
+  "url": "https://github.com/warpem/relay-mcp"
+ },
+ "project:github.com/warpem/torch-projectors": {
+  "desc": null,
+  "label": "warpem/torch-projectors",
+  "license": "MIT",
+  "pushed": "2026-10-02",
+  "stars": 9,
+  "url": "https://github.com/warpem/torch-projectors"
+ },
  "project:github.com/warpem/warp": {
   "desc": null,
   "label": "warpem/warp",
@@ -616,6 +664,22 @@
   "pushed": "2026-12-18",
   "stars": 92,
   "url": "https://github.com/warpem/warp"
+ },
+ "project:github.com/warpem/warp-tm-vis": {
+  "desc": "Visualize 3D template matching results from Warp",
+  "label": "warpem/warp-tm-vis",
+  "license": "BSD-3-Clause",
+  "pushed": "2025-11-24",
+  "stars": 6,
+  "url": "https://github.com/warpem/warp-tm-vis"
+ },
+ "project:github.com/warpem/warpylib": {
+  "desc": null,
+  "label": "warpem/warpylib",
+  "license": "MIT",
+  "pushed": "2026-12-18",
+  "stars": 8,
+  "url": "https://github.com/warpem/warpylib"
  },
  "project:github.com/wright-cemrc-projects/cryoet-montage": {
   "desc": "SerialEM, Python, and Unity Simulations for Cryo-Electron Tomography and Montage Tomography.",

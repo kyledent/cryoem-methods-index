@@ -18,10 +18,12 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 |---|---|---|---|---|---|
 | [IsoNet-cryoET/IsoNet](https://github.com/IsoNet-cryoET/IsoNet) | 92 | 2024-12-29 | MIT (permissive) | Self-supervised learning for isotropic cryoET reconstruction | [Nat Commun 2022](https://doi.org/10.1038/s41467-022-33957-8)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.07.17.452128) |
 | [SBC-Utrecht/PyTom](https://github.com/SBC-Utrecht/PyTom) | 46 | 2026-01-05 | GPL-2.0 (copyleft) ✔ | PyTom software for cryo-tomogram processing — Original PyTom toolbox. New template-matching work is in pytom-match-pick (FridoF/PyTom is a fork) | [J Struct Biol 2012](https://doi.org/10.1016/j.jsb.2011.12.003) |
+| [warpem/miss-alignment](https://github.com/warpem/miss-alignment) | 43 | 2026-11-24 | BSD-3-Clause (permissive) | learns to improve tilt-series alignment by making it worse | [bioRxiv 2026 (preprint)](https://doi.org/10.64898/2026.04.29.721716) |
 | [StochasticAnalytics/emClarity](https://github.com/StochasticAnalytics/emClarity) | 42 | 2025-09-04 | LGPL-3.0 (weak copyleft) |  | [Nat Methods 2018](https://doi.org/10.1038/s41592-018-0167-z)<br>[bioRxiv 2017 (preprint)](https://doi.org/10.1101/231605) |
 | [copick/copick](https://github.com/copick/copick) | 35 | 2026-12-12 | MIT (permissive) | Definitions for a collaborative cryoET annotation tool. | [Protein Sci 2026](https://doi.org/10.1002/pro.70578) |
 | [turonova/novaCTF](https://github.com/turonova/novaCTF) | 34 | 2026-12-08 | GPL-3.0 (copyleft) ✔ | 3D-CTF correction for cryo-electron tomography | [J Struct Biol 2017](https://doi.org/10.1016/j.jsb.2017.07.007) |
 | [teamtomo/teamtomo](https://github.com/teamtomo/teamtomo) | 23 | 2026-12-21 | BSD-3-Clause (permissive) | modular Python packages for cryo-EM and cryo-ET | [Zenodo 2026 (software DOI)](https://doi.org/10.5281/zenodo.18405652) |
+| [warpem/warpylib](https://github.com/warpem/warpylib) | 8 | 2026-12-18 | MIT (permissive) | PyTorch reimplementation of core WarpLib functionality (CTF, tilt-series geometry, subtomogram reconstruction) |  |
 | [IMOD (external)](https://bio3d.colorado.edu/imod/) | – | – | GPL-2.0 (copyleft) ✔ | Tomographic reconstruction, modelling and visualisation — Not on GitHub/GitLab: Mercurial repo at bio3d.colorado.edu/imod/nightlyBuilds/IMOD (see bio3d.colorado.edu/imod/source.html) | [J Struct Biol 1996](https://doi.org/10.1006/jsbi.1996.0013) |
 | [Dynamo (external)](https://www.dynamo-em.org) | – | – | LicenseRef-Dynamo-MIT-style (permissive) ✔ | Subtomogram averaging (MATLAB and standalone) — No public code repository: tar packages (MATLAB version + standalone with MCR) via Google Drive links on the Dynamo wiki Downloads page | [J Struct Biol 2012](https://doi.org/10.1016/j.jsb.2011.12.017)<br>[Acta Cryst D 2017](https://doi.org/10.1107/S2059798317003369) |
 
@@ -43,12 +45,19 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 | [directelectron/deapi](https://github.com/directelectron/deapi) | 7 | 2026-12-17 | MIT (permissive) | The python api for interacting with DE Mission Control Software |  |
 | [ccpem/cryoef (GitLab)](https://gitlab.com/ccpem/cryoef) | 0 | 2019-12-03 | MIT (permissive) | cryoEF is a command-line tool for analysing the orientation distribution of single-particle EM data according to the algorithm described in Naydenova and Russo, 2017 | [Nat Commun 2017](https://doi.org/10.1038/s41467-017-00782-3) |
 
+### Education
+
+| Project | ★ | Last push | License | Description | Papers |
+|---|---|---|---|---|---|
+| [warpem/euler-hunt](https://github.com/warpem/euler-hunt) | 2 | 2026-02-16 | BSD-3-Clause (permissive) | Browser game teaching cryo-EM orientation (Euler angle) determination |  |
+
 ### File formats
 
 | Project | ★ | Last push | License | Description | Papers |
 |---|---|---|---|---|---|
 | [ccpem/mrcfile](https://github.com/ccpem/mrcfile) | 85 | 2026-03-02 | BSD-3-Clause (permissive) | A Python implementation of the MRC2014 file format | [J Struct Biol 2015](https://doi.org/10.1016/j.jsb.2015.04.002) |
 | [azazellochg/3DEM-conventions](https://github.com/azazellochg/3DEM-conventions) | 19 | 2022-02-22 | GPL-3.0 (copyleft) | Conventions for 3DEM software packages | [J Struct Biol 2005](https://doi.org/10.1016/j.jsb.2005.06.001) |
+| [warpem/mrc-parser](https://github.com/warpem/mrc-parser) | 0 | 2026-02-14 | BSD-3-Clause (permissive) | JavaScript/npm parser for MRC files |  |
 
 ### Heterogeneity
 
@@ -78,6 +87,7 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 | [tbepler/topaz](https://github.com/tbepler/topaz) | 224 | 2026-11-13 | GPL-3.0 (copyleft) | Pipeline for particle picking in cryo-electron microscopy images using convolutional neural networks trained from positive and unlabeled examples. Also featuring micrograph and tomogram denoising with DNNs. | [Nat Methods 2019](https://doi.org/10.1038/s41592-019-0575-8)<br>[arXiv 2018 (preprint)](https://arxiv.org/abs/1803.08207)<br>[Nat Commun 2020](https://doi.org/10.1038/s41467-020-18952-1)<br>[bioRxiv 2019 (preprint)](https://doi.org/10.1101/838920) |
 | [SBC-Utrecht/pytom-match-pick](https://github.com/SBC-Utrecht/pytom-match-pick) | 65 | 2026-11-24 | GPL-2.0 (copyleft) | GPU-accelerated template matching for cryo-ET | [J Struct Biol X 2025](https://doi.org/10.1016/j.yjsbx.2025.100125)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.09.17.613497)<br>[Int J Mol Sci 2023](https://doi.org/10.3390/ijms241713375) |
 | [MPI-Dortmund/tomotwin-cryoet](https://github.com/MPI-Dortmund/tomotwin-cryoet) | 48 | 2025-11-24 | MPL-2.0 (weak copyleft) | cryo-ET particle picking by representation and metric learning | [Nat Methods 2023](https://doi.org/10.1038/s41592-023-01878-z)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.06.24.497279) |
+| [warpem/warp-tm-vis](https://github.com/warpem/warp-tm-vis) | 6 | 2025-11-24 | BSD-3-Clause (permissive) | Visualize 3D template matching results from Warp |  |
 
 ### Post-processing
 
@@ -85,7 +95,7 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 |---|---|---|---|---|---|
 | [rsanchezgarc/deepEMhancer](https://github.com/rsanchezgarc/deepEMhancer) | 62 | 2026-09-25 | Apache-2.0 (permissive) | Deep learning for cryo-EM maps post-processing | [Commun Biol 2021](https://doi.org/10.1038/s42003-021-02399-1)<br>[bioRxiv 2020 (preprint)](https://doi.org/10.1101/2020.06.12.148296) |
 | [bforsbe/OccuPy](https://github.com/bforsbe/OccuPy) | 20 | 2026-01-23 | GPL-3.0 (copyleft) |  | [Nat Commun 2023](https://doi.org/10.1038/s41467-023-41478-1)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.01.18.524529) |
-| [cryoTUD/locscale](https://github.com/cryoTUD/locscale) | 8 | 2026-11-22 | BSD-3-Clause (permissive) ✔ | LocScale / LocScale-2.0 local map sharpening | [eLife 2017](https://doi.org/10.7554/eLife.27131)<br>[bioRxiv 2017 (preprint)](https://doi.org/10.1101/121913)<br>[Nat Commun 2026](https://doi.org/10.1038/s41467-026-75327-8)<br>[bioRxiv 2025 (preprint)](https://doi.org/10.1101/2025.09.11.674726) |
+| [cryoTUD/locscale](https://github.com/cryoTUD/locscale) | 8 | 2026-12-21 | BSD-3-Clause (permissive) ✔ | LocScale / LocScale-2.0 local map sharpening | [eLife 2017](https://doi.org/10.7554/eLife.27131)<br>[bioRxiv 2017 (preprint)](https://doi.org/10.1101/121913)<br>[Nat Commun 2026](https://doi.org/10.1038/s41467-026-75327-8)<br>[bioRxiv 2025 (preprint)](https://doi.org/10.1101/2025.09.11.674726) |
 | [ccpem/emda (GitLab)](https://gitlab.com/ccpem/emda) | 3 | 2026-12-17 | MPL-2.0 (weak copyleft) | EM map manipulation tools | [J Struct Biol 2022](https://doi.org/10.1016/j.jsb.2021.107826)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.07.26.453750) |
 
 ### Segmentation
@@ -103,6 +113,7 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 |---|---|---|---|---|---|
 | [michael-0brien/cryojax](https://github.com/michael-0brien/cryojax) | 55 | 2026-12-17 | AGPL-3.0 (copyleft) | A cryo-electron microscopy image simulation library for building data analysis in JAX | [Acta Cryst D 2026](https://doi.org/10.1107/S2059798326000550)<br>[bioRxiv 2025 (preprint)](https://doi.org/10.1101/2025.10.23.682564) |
 | [alexjnoble/VirtualIce](https://github.com/alexjnoble/VirtualIce) | 20 | 2024-10-25 | MIT (permissive) | Half-synthetic cryoEM micrograph generator that projects pdbs>mrcs onto existing buffer cryoEM micrographs | [bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.09.28.615520) |
+| [warpem/torch-projectors](https://github.com/warpem/torch-projectors) | 9 | 2026-10-02 | MIT (permissive) | Differentiable 2D/3D Fourier-space projection library for PyTorch (CPU, CUDA, MPS) |  |
 | [deepet/faket (GitLab)](https://gitlab.com/deepet/faket) | 0 | 2025-08-12 | ⚠️ none ✔ | FakET: Simulating Cryo-Electron Tomograms with Neural Style Transfer | [Structure 2025](https://doi.org/10.1016/j.str.2025.01.020)<br>[arXiv 2023 (preprint)](https://arxiv.org/abs/2304.02011) |
 
 ### Single particle
@@ -111,7 +122,7 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 |---|---|---|---|---|---|
 | [3dem/relion](https://github.com/3dem/relion) | 572 | 2026-12-17 | GPL-2.0 (copyleft) | Image-processing software for cryo-electron microscopy | [J Struct Biol 2012](https://doi.org/10.1016/j.jsb.2012.09.006)<br>[FEBS Open Bio 2024](https://doi.org/10.1002/2211-5463.13873)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.04.26.591129) |
 | [timothygrant80/cisTEM](https://github.com/timothygrant80/cisTEM) | 48 | 2026-11-17 | LicenseRef-Janelia-1.2 (permissive) ✔ | Official source; pre-compiled binaries at cistem.org | [eLife 2018](https://doi.org/10.7554/eLife.35383)<br>[bioRxiv 2018 (preprint)](https://doi.org/10.1101/257618) |
-| [I2PC/xmipp3](https://github.com/I2PC/xmipp3) | 44 | 2026-12-16 | GPL-3.0 (copyleft) | Xmipp is a suite of image processing programs, primarily aimed at single-particle 3D electron microscopy. | [J Struct Biol 2013](https://doi.org/10.1016/j.jsb.2013.09.015) |
+| [I2PC/xmipp3](https://github.com/I2PC/xmipp3) | 44 | 2026-12-21 | GPL-3.0 (copyleft) | Xmipp is a suite of image processing programs, primarily aimed at single-particle 3D electron microscopy. | [J Struct Biol 2013](https://doi.org/10.1016/j.jsb.2013.09.015) |
 | [IsoNet-cryoET/spIsoNet](https://github.com/IsoNet-cryoET/spIsoNet) | 39 | 2026-11-30 | MIT (permissive) | Overcoming the preferred orientation problem in cryoEM with self-supervised deep-learning | [Nat Methods 2024](https://doi.org/10.1038/s41592-024-02505-1)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.04.11.588921) |
 | [SPHIRE (external)](https://sphire.mpg.de) | – | – | GPL-3.0 (copyleft) ✔ | Single-particle analysis suite (MPI Dortmund) — No separate repository: the source is the sphire/ directory of cryoem/eman2, and releases are combined SPHIRE/EMAN2/SPARX releases. TranSPHIRE is at MPI-Dortmund/transphire | [J Vis Exp 2017](https://doi.org/10.3791/55448) |
 
@@ -120,7 +131,7 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 | Project | ★ | Last push | License | Description | Papers |
 |---|---|---|---|---|---|
 | [cryoem/eman2](https://github.com/cryoem/eman2) | 170 | 2026-12-02 | BSD-3-Clause OR GPL-2.0-or-later (permissive) ✔ | A scientific image processing software suite with a focus on CryoEM and CryoET | [J Struct Biol 2007](https://doi.org/10.1016/j.jsb.2006.05.009) |
-| [warpem/warp](https://github.com/warpem/warp) | 92 | 2026-12-18 | GPL-3.0 (copyleft) |  | [Nat Methods 2019](https://doi.org/10.1038/s41592-019-0580-y)<br>[bioRxiv 2018 (preprint)](https://doi.org/10.1101/338558)<br>[Nat Methods 2021](https://doi.org/10.1038/s41592-020-01054-7)<br>[bioRxiv 2020 (preprint)](https://doi.org/10.1101/2020.06.05.136341) |
+| [warpem/warp](https://github.com/warpem/warp) | 92 | 2026-12-18 | GPL-3.0 (copyleft) | Real-time cryo-EM/cryo-ET preprocessing (Warp) and multi-particle refinement (M) | [Nat Methods 2019](https://doi.org/10.1038/s41592-019-0580-y)<br>[bioRxiv 2018 (preprint)](https://doi.org/10.1101/338558)<br>[Nat Methods 2021](https://doi.org/10.1038/s41592-020-01054-7)<br>[bioRxiv 2020 (preprint)](https://doi.org/10.1101/2020.06.05.136341) |
 
 ### Workflows
 
@@ -128,8 +139,10 @@ _Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPOR
 |---|---|---|---|---|---|
 | [asarnow/pyem](https://github.com/asarnow/pyem) | 144 | 2026-09-12 | GPL-3.0 (copyleft) | Python programs for electron microscopy | [Zenodo 2019 (software DOI)](https://doi.org/10.5281/zenodo.3576630) |
 | [cryoem-uoft/cryosparc-tools](https://github.com/cryoem-uoft/cryosparc-tools) | 52 | 2026-12-15 | BSD-3-Clause (permissive) | Python library that enables scripting access to CryoSPARC, a cryo-EM software package. | [Nat Methods 2017](https://doi.org/10.1038/nmeth.4169) |
+| [warpem/relay](https://github.com/warpem/relay) | 13 | 2026-12-19 | MIT (permissive) | Web-based platform for building, running and monitoring cryo-EM processing pipelines |  |
 | [ccpem/ccpem-pipeliner (GitLab)](https://gitlab.com/ccpem/ccpem-pipeliner) | 9 | 2026-12-18 | MPL-2.0 (weak copyleft) | Python pipeliner for CCP-EM and RELION | [Acta Cryst D 2017 (CCP-EM suite)](https://doi.org/10.1107/S2059798317007859) |
 | [scipion-em/scipion-app](https://github.com/scipion-em/scipion-app) | 7 | 2026-11-05 | GPL-3.0 (copyleft) | Base Scipion application that is based on pyworkflow and all extension plugins | [J Struct Biol 2016](https://doi.org/10.1016/j.jsb.2016.04.010) |
+| [warpem/relay-mcp](https://github.com/warpem/relay-mcp) | 0 | 2026-07-04 | ⚠️ none ✔ | Claude Code plugin for the Relay cryo-EM workflow platform |  |
 
 ## License analysis
 
@@ -137,11 +150,11 @@ Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were che
 
 | Class | Projects |
 |---|---|
-| Permissive | 24 |
+| Permissive | 31 |
 | Weak copyleft | 4 |
 | Copyleft | 22 |
 | Non-commercial | 2 |
-| None | 2 |
+| None | 3 |
 
 ### Hand-reviewed
 
@@ -164,6 +177,7 @@ Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were che
 | [timothygrant80/cisTEM](https://github.com/timothygrant80/cisTEM) | LicenseRef-Janelia-1.2 | COPYING: Janelia Research Campus Software License 1.2, BSD-3-style permissive terms (HHMI). | 2026-12-21 |
 | [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff) | LicenseRef-TEMPy-ReFF-Academic | LICENCE.md: custom licence, (c) Leibniz Institute of Virology. Free for academic and not-for-profit research and teaching; commercial use needs a separate paid licence from the authors. Third-party licences are in licences/. | 2026-12-21 |
 | [turonova/novaCTF](https://github.com/turonova/novaCTF) | GPL-3.0 | No LICENSE file; the README states GPL v3. | 2026-12-21 |
+| [warpem/relay-mcp](https://github.com/warpem/relay-mcp) | NONE | No licence file; README and plugin.json do not state a licence. | 2026-12-21 |
 
 ## People
 
@@ -238,7 +252,7 @@ Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were che
 |---|---|---|
 | [3dem](https://github.com/3dem) | 21 | RELION and MRC LMB projects |
 | [ccpem](https://github.com/ccpem) | 7 | CCP-EM on GitHub: mrcfile, affinity-vae, empiarreader |
-| [ccpem (GitLab)](https://gitlab.com/groups/ccpem) |  | CCP-EM main development: pipeliner, EMDA, cryoEF |
+| [ccpem (GitLab)](https://gitlab.com/groups/ccpem) | 33 | CCP-EM main development: pipeliner, EMDA, cryoEF |
 | [cianfrocco-lab](https://github.com/cianfrocco-lab) | 11 | Cloud and automated processing |
 | [copick](https://github.com/copick) | 21 | Collaborative cryo-ET annotation |
 | [cryoem-uoft](https://github.com/cryoem-uoft) | 5 | cryoSPARC tools |

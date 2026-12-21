@@ -574,7 +574,60 @@
           "label": "bioRxiv 2020",
           "url": "https://doi.org/10.1101/2020.06.05.136341"
         }
+      ],
+      "desc": "Real-time cryo-EM/cryo-ET preprocessing (Warp) and multi-particle refinement (M)"
+    },
+    {
+      "repo": "warpem/miss-alignment",
+      "area": "Cryo-ET",
+      "desc": "Self-supervised tilt-series alignment refinement: learns to improve alignment by making it worse",
+      "papers": [
+        {
+          "kind": "preprint",
+          "label": "bioRxiv 2026",
+          "url": "https://doi.org/10.64898/2026.04.29.721716"
+        }
       ]
+    },
+    {
+      "repo": "warpem/warpylib",
+      "area": "Cryo-ET",
+      "desc": "PyTorch reimplementation of core WarpLib functionality (CTF, tilt-series geometry, subtomogram reconstruction)"
+    },
+    {
+      "repo": "warpem/torch-projectors",
+      "area": "Simulation",
+      "desc": "Differentiable 2D/3D Fourier-space projection library for PyTorch (CPU, CUDA, MPS)"
+    },
+    {
+      "repo": "warpem/warp-tm-vis",
+      "area": "Particle picking",
+      "desc": "Visualise 3D template-matching results from Warp"
+    },
+    {
+      "repo": "warpem/relay",
+      "area": "Workflows",
+      "desc": "Web-based platform for building, running and monitoring cryo-EM processing pipelines"
+    },
+    {
+      "repo": "warpem/relay-mcp",
+      "area": "Workflows",
+      "desc": "Claude Code plugin (MCP tools) for the Relay workflow platform",
+      "license_review": {
+        "spdx": "NONE",
+        "note": "No licence file; README and plugin.json do not state a licence.",
+        "reviewed": "2026-12-21"
+      }
+    },
+    {
+      "repo": "warpem/mrc-parser",
+      "area": "File formats",
+      "desc": "JavaScript/npm parser for MRC files"
+    },
+    {
+      "repo": "warpem/euler-hunt",
+      "area": "Education",
+      "desc": "Browser game teaching cryo-EM orientation (Euler angle) determination"
     },
     {
       "repo": "cryoem/eman2",
