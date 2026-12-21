@@ -205,6 +205,14 @@ def render_papers(papers):
     return "<br>".join(parts)
 
 
+def render_person_papers(papers):
+    out = []
+    for x in papers:
+        tag = {"preprint": ", preprint", "software": ", software DOI"}.get(x["kind"], "")
+        out.append(f"[{x['title']}]({x['url']}) ({x['label']}{tag})")
+    return "<br>".join(out)
+
+
 def cell(text):
     return (text or "").replace("|", "\\|").replace("\n", " ").strip()
 
@@ -287,11 +295,11 @@ def main():
         if u:
             people.append((p, u))
     for area in sorted({p["area"] for p, _ in people}):
-        lines += [f"### {area}", "", "| Person | Affiliation | Known for |", "|---|---|---|"]
+        lines += [f"### {area}", "", "| Person | Affiliation | Known for | Key papers |", "|---|---|---|---|"]
         for p, u in sorted((x for x in people if x[0]["area"] == area), key=lambda x: x[0]["login"].lower()):
-            name = u.get("name") or ""
+            name = u.get("name") or p.get("name") or ""
             label = f"{name} (@{u['login']})" if name else f"@{u['login']}"
-            lines.append(f"| [{cell(label)}]({u['html_url']}) | {cell(u.get('company'))} | {cell(p['note'])} |")
+            lines.append(f"| [{cell(label)}]({u['html_url']}) | {cell(u.get('company'))} | {cell(p['note'])} | {render_person_papers(p.get('papers', []))} |")
         lines.append("")
 
     lines += ["## Organizations", "", "| Organization | Repos | Focus |", "|---|---|---|"]

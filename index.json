@@ -3,52 +3,200 @@
     {
       "login": "scheres",
       "area": "Single particle",
-      "note": "RELION, ModelAngelo, DynaMight (via 3dem)"
+      "note": "RELION, ModelAngelo, DynaMight (via 3dem)",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "RELION",
+          "label": "J Struct Biol 2012",
+          "url": "https://doi.org/10.1016/j.jsb.2012.09.006"
+        },
+        {
+          "kind": "paper",
+          "title": "RELION-3",
+          "label": "eLife 2018",
+          "url": "https://doi.org/10.7554/eLife.42166"
+        },
+        {
+          "kind": "paper",
+          "title": "ModelAngelo",
+          "label": "Nature 2024",
+          "url": "https://doi.org/10.1038/s41586-024-07215-4"
+        }
+      ]
     },
     {
       "login": "biochem-fan",
       "area": "Single particle",
-      "note": "RELION developer; also serial crystallography tools"
+      "note": "RELION developer; also serial crystallography tools",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Single-particle cryo-EM at atomic resolution",
+          "label": "Nature 2020",
+          "url": "https://doi.org/10.1038/s41586-020-2829-0"
+        },
+        {
+          "kind": "paper",
+          "title": "Multi-body refinement in RELION",
+          "label": "eLife 2018",
+          "url": "https://doi.org/10.7554/eLife.36861"
+        },
+        {
+          "kind": "paper",
+          "title": "RELION-3",
+          "label": "eLife 2018",
+          "url": "https://doi.org/10.7554/eLife.42166"
+        }
+      ],
+      "name": "Takanori Nakane"
     },
     {
       "login": "dtegunov",
       "area": "Single particle / Cryo-ET",
-      "note": "Warp / M (via warpem)"
+      "note": "Warp / M (via warpem)",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Warp",
+          "label": "Nat Methods 2019",
+          "url": "https://doi.org/10.1038/s41592-019-0580-y"
+        },
+        {
+          "kind": "paper",
+          "title": "M",
+          "label": "Nat Methods 2021",
+          "url": "https://doi.org/10.1038/s41592-020-01054-7"
+        }
+      ]
     },
     {
       "login": "tbepler",
       "area": "Machine learning",
-      "note": "Topaz picking and denoising; leads SMLC at NYSBC"
+      "note": "Topaz picking and denoising; leads SMLC at NYSBC",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Topaz particle picking",
+          "label": "Nat Methods 2019",
+          "url": "https://doi.org/10.1038/s41592-019-0575-8"
+        },
+        {
+          "kind": "paper",
+          "title": "Topaz-Denoise",
+          "label": "Nat Commun 2020",
+          "url": "https://doi.org/10.1038/s41467-020-18952-1"
+        }
+      ]
     },
     {
       "login": "asarnow",
       "area": "Single particle",
-      "note": "pyem: conversion between cryoSPARC, RELION and others"
+      "note": "pyem: conversion between cryoSPARC, RELION and others",
+      "papers": [
+        {
+          "kind": "software",
+          "title": "UCSF pyem",
+          "label": "Zenodo 2019",
+          "url": "https://doi.org/10.5281/zenodo.3576630"
+        }
+      ]
     },
     {
       "login": "azazellochg",
       "area": "Single particle",
-      "note": "3DEM conventions, MDCatch, RELION / SerialEM / EPU scripts"
+      "note": "3DEM conventions, MDCatch, RELION / SerialEM / EPU scripts",
+      "papers": [
+        {
+          "kind": "preprint",
+          "title": "Using RELION within Scipion",
+          "label": "bioRxiv 2020",
+          "url": "https://doi.org/10.1101/2020.12.06.399808"
+        }
+      ]
     },
     {
       "login": "delarosatrevin",
       "area": "Workflows / facilities",
-      "note": "Scipion, EMhub"
+      "note": "Scipion, EMhub",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Scipion",
+          "label": "J Struct Biol 2016",
+          "url": "https://doi.org/10.1016/j.jsb.2016.04.010"
+        },
+        {
+          "kind": "paper",
+          "title": "Xmipp 3.0",
+          "label": "J Struct Biol 2013",
+          "url": "https://doi.org/10.1016/j.jsb.2013.09.015"
+        }
+      ]
     },
     {
       "login": "bforsbe",
       "area": "Single particle",
-      "note": "OccuPy: occupancy estimation and map modification"
+      "note": "OccuPy: occupancy estimation and map modification",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "OccuPy local filter",
+          "label": "Nat Commun 2023",
+          "url": "https://doi.org/10.1038/s41467-023-41478-1"
+        },
+        {
+          "kind": "paper",
+          "title": "RELION-2 GPU acceleration",
+          "label": "eLife 2016",
+          "url": "https://doi.org/10.7554/eLife.18722"
+        }
+      ]
     },
     {
       "login": "mcianfrocco",
       "area": "Workflows / facilities",
-      "note": "Cloud processing, automated preprocessing (cianfrocco-lab)"
+      "note": "Cloud processing, automated preprocessing (cianfrocco-lab)",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Cryo-EM processing in the cloud",
+          "label": "eLife 2015",
+          "url": "https://doi.org/10.7554/eLife.06664"
+        },
+        {
+          "kind": "paper",
+          "title": "User-free preprocessing routines",
+          "label": "Structure 2020",
+          "url": "https://doi.org/10.1016/j.str.2020.03.008"
+        }
+      ]
     },
     {
       "login": "alexjnoble",
       "area": "Machine learning",
-      "note": "VirtualIce synthetic micrographs, Topaz 2.5D"
+      "note": "VirtualIce synthetic micrographs, Topaz 2.5D",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Sample and grid characterization by tomography",
+          "label": "eLife 2018",
+          "url": "https://doi.org/10.7554/eLife.34257"
+        },
+        {
+          "kind": "paper",
+          "title": "Particle adsorption to the air–water interface",
+          "label": "Nat Methods 2018",
+          "url": "https://doi.org/10.1038/s41592-018-0139-3"
+        },
+        {
+          "kind": "preprint",
+          "title": "VirtualIce",
+          "label": "bioRxiv 2024",
+          "url": "https://doi.org/10.1101/2024.09.28.615520"
+        }
+      ],
+      "name": "Alex J. Noble"
     },
     {
       "login": "attamatti",
@@ -58,37 +206,125 @@
     {
       "login": "maxewilkinson",
       "area": "Data collection",
-      "note": "EPU plotting, cryo-EM helper scripts"
+      "note": "EPU plotting, cryo-EM helper scripts",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Phage-triggered reverse transcription (DRT2)",
+          "label": "Science 2024",
+          "url": "https://doi.org/10.1126/science.adq3977"
+        }
+      ]
     },
     {
       "login": "DustinMorado",
       "area": "Cryo-ET",
-      "note": "subTOM, EPU AFIS optics groups"
+      "note": "subTOM, EPU AFIS optics groups",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Tomoauto protocol",
+          "label": "J Vis Exp 2016",
+          "url": "https://doi.org/10.3791/53608-v"
+        },
+        {
+          "kind": "preprint",
+          "title": "Using RELION within Scipion",
+          "label": "bioRxiv 2020",
+          "url": "https://doi.org/10.1101/2020.12.06.399808"
+        }
+      ]
     },
     {
       "login": "johnrubinstein",
       "area": "Hardware",
-      "note": "Home-built grid freezing devices and controllers"
+      "note": "Home-built grid freezing devices and controllers",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "cryoSPARC",
+          "label": "Nat Methods 2017",
+          "url": "https://doi.org/10.1038/nmeth.4169"
+        },
+        {
+          "kind": "paper",
+          "title": "Shake-it-off specimen preparation",
+          "label": "Acta Cryst D 2019",
+          "url": "https://doi.org/10.1107/S2059798319014372"
+        }
+      ]
     },
     {
       "login": "alisterburt",
       "area": "Cryo-ET",
-      "note": "teamtomo, napari tools, Dynamo to Warp/RELION/M"
+      "note": "teamtomo, napari tools, Dynamo to Warp/RELION/M",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Cryo-ET pipeline in RELION-5",
+          "label": "FEBS Open Bio 2024",
+          "url": "https://doi.org/10.1002/2211-5463.13873"
+        }
+      ]
     },
     {
       "login": "turonova",
       "area": "Cryo-ET",
-      "note": "novaCTF, novaSTA, cryoTIGER, ARCTiC"
+      "note": "novaCTF, novaSTA, cryoTIGER, ARCTiC",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "NovaCTF",
+          "label": "J Struct Biol 2017",
+          "url": "https://doi.org/10.1016/j.jsb.2017.07.007"
+        },
+        {
+          "kind": "paper",
+          "title": "Benchmarking tomographic acquisition schemes",
+          "label": "Nat Commun 2020",
+          "url": "https://doi.org/10.1038/s41467-020-14535-2"
+        }
+      ],
+      "name": "Beata Turoňová"
     },
     {
       "login": "McHaillet",
       "area": "Cryo-ET",
-      "note": "Tilt-series alignment, micrograph simulation"
+      "note": "Tilt-series alignment, micrograph simulation",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "pytom-match-pick",
+          "label": "J Struct Biol X 2025",
+          "url": "https://doi.org/10.1016/j.yjsbx.2025.100125"
+        },
+        {
+          "kind": "paper",
+          "title": "Extensive angular sampling for template matching",
+          "label": "Int J Mol Sci 2023",
+          "url": "https://doi.org/10.3390/ijms241713375"
+        }
+      ]
     },
     {
       "login": "eisfabian",
       "area": "Data collection",
-      "note": "PACEtomo, SPACEtomo (SerialEM)"
+      "note": "PACEtomo, SPACEtomo (SerialEM)",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "PACEtomo",
+          "label": "Nat Methods 2022",
+          "url": "https://doi.org/10.1038/s41592-022-01690-1"
+        },
+        {
+          "kind": "paper",
+          "title": "SPACEtomo",
+          "label": "Nat Methods 2024",
+          "url": "https://doi.org/10.1038/s41592-024-02373-9"
+        }
+      ],
+      "name": "Fabian Eisenstein"
     },
     {
       "login": "shahpnmlab",
@@ -98,12 +334,28 @@
     {
       "login": "rdrighetto",
       "area": "Cryo-ET",
-      "note": "EM image processing and HPC"
+      "note": "EM image processing and HPC",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Single-particle cryo-EM of disordered 2D crystals",
+          "label": "Nat Commun 2019",
+          "url": "https://doi.org/10.1038/s41467-019-09661-5"
+        }
+      ]
     },
     {
       "login": "hermankhfung",
       "area": "Cryo-ET",
-      "note": "3DCT correlative light and electron microscopy"
+      "note": "3DCT correlative light and electron microscopy",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Genetically encoded multimeric (GEM) tags",
+          "label": "Nat Methods 2023",
+          "url": "https://doi.org/10.1038/s41592-023-02053-0"
+        }
+      ]
     },
     {
       "login": "xuchen66",
@@ -113,17 +365,47 @@
     {
       "login": "martinschorb",
       "area": "Data collection",
-      "note": "SerialEM automation, HPC access (EMBL)"
+      "note": "SerialEM automation, HPC access (EMBL)",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Software tools for automated TEM",
+          "label": "Nat Methods 2019",
+          "url": "https://doi.org/10.1038/s41592-019-0396-9"
+        }
+      ]
     },
     {
       "login": "DavidLanders95",
       "area": "Simulation",
-      "note": "TEM optics modelling in JAX"
+      "note": "TEM optics modelling in JAX",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "TEMGYM Advanced",
+          "label": "Ultramicroscopy 2023",
+          "url": "https://doi.org/10.1016/j.ultramic.2023.113738"
+        }
+      ]
     },
     {
       "login": "mgflast",
       "area": "Cryo-ET",
-      "note": "easymode, Ais, Pom"
+      "note": "easymode, Ais, Pom",
+      "papers": [
+        {
+          "kind": "paper",
+          "title": "Ais",
+          "label": "eLife 2024",
+          "url": "https://doi.org/10.7554/eLife.98552"
+        },
+        {
+          "kind": "preprint",
+          "title": "easymode",
+          "label": "bioRxiv 2026",
+          "url": "https://doi.org/10.64898/2026.05.19.726344"
+        }
+      ]
     }
   ],
   "orgs": [

@@ -175,68 +175,68 @@ No license detected, a non-standard license, or unknown status. With no license,
 
 ### Cryo-ET
 
-| Person | Affiliation | Known for |
-|---|---|---|
-| [Alister Burt (@alisterburt)](https://github.com/alisterburt) |  | teamtomo, napari tools, Dynamo to Warp/RELION/M |
-| [Dustin Morado (@DustinMorado)](https://github.com/DustinMorado) | Science for Life Laboratory (SciLifeLab) | subTOM, EPU AFIS optics groups |
-| [Herman Fung (@hermankhfung)](https://github.com/hermankhfung) |  | 3DCT correlative light and electron microscopy |
-| [Marten Chaillet (@McHaillet)](https://github.com/McHaillet) | Delft University of Technology | Tilt-series alignment, micrograph simulation |
-| [Mart So-Last (@mgflast)](https://github.com/mgflast) | MRC LMB | easymode, Ais, Pom |
-| [Ricardo Righetto (@rdrighetto)](https://github.com/rdrighetto) |  | EM image processing and HPC |
-| [Pranav NM Shah (@shahpnmlab)](https://github.com/shahpnmlab) |  | tomocpt, tomcat, IMOD / Warp wrappers |
-| [@turonova](https://github.com/turonova) |  | novaCTF, novaSTA, cryoTIGER, ARCTiC |
+| Person | Affiliation | Known for | Key papers |
+|---|---|---|---|
+| [Alister Burt (@alisterburt)](https://github.com/alisterburt) |  | teamtomo, napari tools, Dynamo to Warp/RELION/M | [Cryo-ET pipeline in RELION-5](https://doi.org/10.1002/2211-5463.13873) (FEBS Open Bio 2024) |
+| [Dustin Morado (@DustinMorado)](https://github.com/DustinMorado) | Science for Life Laboratory (SciLifeLab) | subTOM, EPU AFIS optics groups | [Tomoauto protocol](https://doi.org/10.3791/53608-v) (J Vis Exp 2016)<br>[Using RELION within Scipion](https://doi.org/10.1101/2020.12.06.399808) (bioRxiv 2020, preprint) |
+| [Herman Fung (@hermankhfung)](https://github.com/hermankhfung) |  | 3DCT correlative light and electron microscopy | [Genetically encoded multimeric (GEM) tags](https://doi.org/10.1038/s41592-023-02053-0) (Nat Methods 2023) |
+| [Marten Chaillet (@McHaillet)](https://github.com/McHaillet) | Delft University of Technology | Tilt-series alignment, micrograph simulation | [pytom-match-pick](https://doi.org/10.1016/j.yjsbx.2025.100125) (J Struct Biol X 2025)<br>[Extensive angular sampling for template matching](https://doi.org/10.3390/ijms241713375) (Int J Mol Sci 2023) |
+| [Mart So-Last (@mgflast)](https://github.com/mgflast) | MRC LMB | easymode, Ais, Pom | [Ais](https://doi.org/10.7554/eLife.98552) (eLife 2024)<br>[easymode](https://doi.org/10.64898/2026.05.19.726344) (bioRxiv 2026, preprint) |
+| [Ricardo Righetto (@rdrighetto)](https://github.com/rdrighetto) |  | EM image processing and HPC | [Single-particle cryo-EM of disordered 2D crystals](https://doi.org/10.1038/s41467-019-09661-5) (Nat Commun 2019) |
+| [Pranav NM Shah (@shahpnmlab)](https://github.com/shahpnmlab) |  | tomocpt, tomcat, IMOD / Warp wrappers |  |
+| [Beata Turoňová (@turonova)](https://github.com/turonova) |  | novaCTF, novaSTA, cryoTIGER, ARCTiC | [NovaCTF](https://doi.org/10.1016/j.jsb.2017.07.007) (J Struct Biol 2017)<br>[Benchmarking tomographic acquisition schemes](https://doi.org/10.1038/s41467-020-14535-2) (Nat Commun 2020) |
 
 ### Data collection
 
-| Person | Affiliation | Known for |
-|---|---|---|
-| [Matti (@attamatti)](https://github.com/attamatti) | University of Leeds | EPU analysis, orientation equalisation |
-| [@eisfabian](https://github.com/eisfabian) |  | PACEtomo, SPACEtomo (SerialEM) |
-| [Martin Schorb (@martinschorb)](https://github.com/martinschorb) |  | SerialEM automation, HPC access (EMBL) |
-| [Max Wilkinson (@maxewilkinson)](https://github.com/maxewilkinson) |  | EPU plotting, cryo-EM helper scripts |
-| [@xuchen66](https://github.com/xuchen66) |  | SerialEM scripts and docs |
+| Person | Affiliation | Known for | Key papers |
+|---|---|---|---|
+| [Matti (@attamatti)](https://github.com/attamatti) | University of Leeds | EPU analysis, orientation equalisation |  |
+| [Fabian Eisenstein (@eisfabian)](https://github.com/eisfabian) |  | PACEtomo, SPACEtomo (SerialEM) | [PACEtomo](https://doi.org/10.1038/s41592-022-01690-1) (Nat Methods 2022)<br>[SPACEtomo](https://doi.org/10.1038/s41592-024-02373-9) (Nat Methods 2024) |
+| [Martin Schorb (@martinschorb)](https://github.com/martinschorb) |  | SerialEM automation, HPC access (EMBL) | [Software tools for automated TEM](https://doi.org/10.1038/s41592-019-0396-9) (Nat Methods 2019) |
+| [Max Wilkinson (@maxewilkinson)](https://github.com/maxewilkinson) |  | EPU plotting, cryo-EM helper scripts | [Phage-triggered reverse transcription (DRT2)](https://doi.org/10.1126/science.adq3977) (Science 2024) |
+| [@xuchen66](https://github.com/xuchen66) |  | SerialEM scripts and docs |  |
 
 ### Hardware
 
-| Person | Affiliation | Known for |
-|---|---|---|
-| [John Rubinstein (@johnrubinstein)](https://github.com/johnrubinstein) | The Hospital for Sick Children / University of Toronto | Home-built grid freezing devices and controllers |
+| Person | Affiliation | Known for | Key papers |
+|---|---|---|---|
+| [John Rubinstein (@johnrubinstein)](https://github.com/johnrubinstein) | The Hospital for Sick Children / University of Toronto | Home-built grid freezing devices and controllers | [cryoSPARC](https://doi.org/10.1038/nmeth.4169) (Nat Methods 2017)<br>[Shake-it-off specimen preparation](https://doi.org/10.1107/S2059798319014372) (Acta Cryst D 2019) |
 
 ### Machine learning
 
-| Person | Affiliation | Known for |
-|---|---|---|
-| [@alexjnoble](https://github.com/alexjnoble) |  | VirtualIce synthetic micrographs, Topaz 2.5D |
-| [Tristan Bepler (@tbepler)](https://github.com/tbepler) | MIT | Topaz picking and denoising; leads SMLC at NYSBC |
+| Person | Affiliation | Known for | Key papers |
+|---|---|---|---|
+| [Alex J. Noble (@alexjnoble)](https://github.com/alexjnoble) |  | VirtualIce synthetic micrographs, Topaz 2.5D | [Sample and grid characterization by tomography](https://doi.org/10.7554/eLife.34257) (eLife 2018)<br>[Particle adsorption to the air–water interface](https://doi.org/10.1038/s41592-018-0139-3) (Nat Methods 2018)<br>[VirtualIce](https://doi.org/10.1101/2024.09.28.615520) (bioRxiv 2024, preprint) |
+| [Tristan Bepler (@tbepler)](https://github.com/tbepler) | MIT | Topaz picking and denoising; leads SMLC at NYSBC | [Topaz particle picking](https://doi.org/10.1038/s41592-019-0575-8) (Nat Methods 2019)<br>[Topaz-Denoise](https://doi.org/10.1038/s41467-020-18952-1) (Nat Commun 2020) |
 
 ### Simulation
 
-| Person | Affiliation | Known for |
-|---|---|---|
-| [David-Landers (@DavidLanders95)](https://github.com/DavidLanders95) |  | TEM optics modelling in JAX |
+| Person | Affiliation | Known for | Key papers |
+|---|---|---|---|
+| [David-Landers (@DavidLanders95)](https://github.com/DavidLanders95) |  | TEM optics modelling in JAX | [TEMGYM Advanced](https://doi.org/10.1016/j.ultramic.2023.113738) (Ultramicroscopy 2023) |
 
 ### Single particle
 
-| Person | Affiliation | Known for |
-|---|---|---|
-| [Daniel Asarnow (@asarnow)](https://github.com/asarnow) | University of Washington | pyem: conversion between cryoSPARC, RELION and others |
-| [Grigory Sharov (@azazellochg)](https://github.com/azazellochg) | MRC LMB | 3DEM conventions, MDCatch, RELION / SerialEM / EPU scripts |
-| [Björn Forsberg (@bforsbe)](https://github.com/bforsbe) |  | OccuPy: occupancy estimation and map modification |
-| [biochem_fan (@biochem-fan)](https://github.com/biochem-fan) |  | RELION developer; also serial crystallography tools |
-| [Sjors Scheres (@scheres)](https://github.com/scheres) | MRC Laboratory of Molecular Biology | RELION, ModelAngelo, DynaMight (via 3dem) |
+| Person | Affiliation | Known for | Key papers |
+|---|---|---|---|
+| [Daniel Asarnow (@asarnow)](https://github.com/asarnow) | University of Washington | pyem: conversion between cryoSPARC, RELION and others | [UCSF pyem](https://doi.org/10.5281/zenodo.3576630) (Zenodo 2019, software DOI) |
+| [Grigory Sharov (@azazellochg)](https://github.com/azazellochg) | MRC LMB | 3DEM conventions, MDCatch, RELION / SerialEM / EPU scripts | [Using RELION within Scipion](https://doi.org/10.1101/2020.12.06.399808) (bioRxiv 2020, preprint) |
+| [Björn Forsberg (@bforsbe)](https://github.com/bforsbe) |  | OccuPy: occupancy estimation and map modification | [OccuPy local filter](https://doi.org/10.1038/s41467-023-41478-1) (Nat Commun 2023)<br>[RELION-2 GPU acceleration](https://doi.org/10.7554/eLife.18722) (eLife 2016) |
+| [biochem_fan (@biochem-fan)](https://github.com/biochem-fan) |  | RELION developer; also serial crystallography tools | [Single-particle cryo-EM at atomic resolution](https://doi.org/10.1038/s41586-020-2829-0) (Nature 2020)<br>[Multi-body refinement in RELION](https://doi.org/10.7554/eLife.36861) (eLife 2018)<br>[RELION-3](https://doi.org/10.7554/eLife.42166) (eLife 2018) |
+| [Sjors Scheres (@scheres)](https://github.com/scheres) | MRC Laboratory of Molecular Biology | RELION, ModelAngelo, DynaMight (via 3dem) | [RELION](https://doi.org/10.1016/j.jsb.2012.09.006) (J Struct Biol 2012)<br>[RELION-3](https://doi.org/10.7554/eLife.42166) (eLife 2018)<br>[ModelAngelo](https://doi.org/10.1038/s41586-024-07215-4) (Nature 2024) |
 
 ### Single particle / Cryo-ET
 
-| Person | Affiliation | Known for |
-|---|---|---|
-| [Dimitry Tegunov (@dtegunov)](https://github.com/dtegunov) |  | Warp / M (via warpem) |
+| Person | Affiliation | Known for | Key papers |
+|---|---|---|---|
+| [Dimitry Tegunov (@dtegunov)](https://github.com/dtegunov) |  | Warp / M (via warpem) | [Warp](https://doi.org/10.1038/s41592-019-0580-y) (Nat Methods 2019)<br>[M](https://doi.org/10.1038/s41592-020-01054-7) (Nat Methods 2021) |
 
 ### Workflows / facilities
 
-| Person | Affiliation | Known for |
-|---|---|---|
-| [Jose Miguel de la Rosa Trevin (@delarosatrevin)](https://github.com/delarosatrevin) | St Jude Children's Research Hospital | Scipion, EMhub |
-| [Michael A. Cianfrocco (@mcianfrocco)](https://github.com/mcianfrocco) | University of Michigan | Cloud processing, automated preprocessing (cianfrocco-lab) |
+| Person | Affiliation | Known for | Key papers |
+|---|---|---|---|
+| [Jose Miguel de la Rosa Trevin (@delarosatrevin)](https://github.com/delarosatrevin) | St Jude Children's Research Hospital | Scipion, EMhub | [Scipion](https://doi.org/10.1016/j.jsb.2016.04.010) (J Struct Biol 2016)<br>[Xmipp 3.0](https://doi.org/10.1016/j.jsb.2013.09.015) (J Struct Biol 2013) |
+| [Michael A. Cianfrocco (@mcianfrocco)](https://github.com/mcianfrocco) | University of Michigan | Cloud processing, automated preprocessing (cianfrocco-lab) | [Cryo-EM processing in the cloud](https://doi.org/10.7554/eLife.06664) (eLife 2015)<br>[User-free preprocessing routines](https://doi.org/10.1016/j.str.2020.03.008) (Structure 2020) |
 
 ## Organizations
 
