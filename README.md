@@ -1,6 +1,6 @@
 # Cryo-EM methods development index
 
-People, organizations and projects on GitHub working on cryo-EM and cryo-ET methods.
+People, organizations and projects on GitHub and GitLab working on cryo-EM and cryo-ET methods.
 Edit `index.json`, then run `python update.py` to refresh stars and activity.
 
 Curated by [@kyledent](https://github.com/kyledent). Descriptions are the curator's summaries;
@@ -37,6 +37,7 @@ _Last updated: 2026-12-21_
 | [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy) | 18 | 2025-03-09 | Public release of Ptolemy package for automated targeting of Cryo-EM grids |
 | [wright-cemrc-projects/cryoet-montage](https://github.com/wright-cemrc-projects/cryoet-montage) | 17 | 2024-10-25 | SerialEM, Python, and Unity Simulations for Cryo-Electron Tomography and Montage Tomography. |
 | [directelectron/deapi](https://github.com/directelectron/deapi) | 7 | 2026-12-17 | The python api for interacting with DE Mission Control Software |
+| [ccpem/cryoef (GitLab)](https://gitlab.com/ccpem/cryoef) | 0 | 2019-12-03 | cryoEF is a command-line tool for analysing the orientation distribution of single-particle EM data according to the algorithm described in Naydenova and Russo, 2017 |
 
 ### File formats
 
@@ -62,6 +63,8 @@ _Last updated: 2026-12-21_
 |---|---|---|---|
 | [3dem/model-angelo](https://github.com/3dem/model-angelo) | 179 | 2026-12-15 | Automatic atomic model building program for cryo-EM maps |
 | [pemsley/coot](https://github.com/pemsley/coot) | 176 | 2026-12-19 | Software for macromolecular model-building |
+| [gchojnowski/checkmysequence (GitLab)](https://gitlab.com/gchojnowski/checkmysequence) | 1 | 2026-10-14 | sequence assignment validation in MX and EM models |
+| [gchojnowski/doublehelix (GitLab)](https://gitlab.com/gchojnowski/doublehelix) | 0 | 2026-08-18 | sequence identification/assignment and base-pairing restraints for RNA/DNA models in EM and MX |
 
 ### Particle picking
 
@@ -76,6 +79,7 @@ _Last updated: 2026-12-21_
 |---|---|---|---|
 | [rsanchezgarc/deepEMhancer](https://github.com/rsanchezgarc/deepEMhancer) | 62 | 2026-09-25 | Deep learning for cryo-EM maps post-processing |
 | [bforsbe/OccuPy](https://github.com/bforsbe/OccuPy) | 20 | 2026-01-23 |  |
+| [ccpem/emda (GitLab)](https://gitlab.com/ccpem/emda) | 3 | 2026-12-17 | EM map manipulation tools |
 
 ### Simulation
 
@@ -83,6 +87,7 @@ _Last updated: 2026-12-21_
 |---|---|---|---|
 | [michael-0brien/cryojax](https://github.com/michael-0brien/cryojax) | 55 | 2026-12-17 | A cryo-electron microscopy image simulation library for building data analysis in JAX |
 | [alexjnoble/VirtualIce](https://github.com/alexjnoble/VirtualIce) | 20 | 2024-10-25 | Half-synthetic cryoEM micrograph generator that projects pdbs>mrcs onto existing buffer cryoEM micrographs |
+| [deepet/faket (GitLab)](https://gitlab.com/deepet/faket) | 0 | 2025-08-12 | FakET: Simulating Cryo-Electron Tomograms with Neural Style Transfer |
 
 ### Single particle
 
@@ -105,6 +110,7 @@ _Last updated: 2026-12-21_
 |---|---|---|---|
 | [asarnow/pyem](https://github.com/asarnow/pyem) | 144 | 2026-09-12 | Python programs for electron microscopy |
 | [cryoem-uoft/cryosparc-tools](https://github.com/cryoem-uoft/cryosparc-tools) | 52 | 2026-12-15 | Python library that enables scripting access to CryoSPARC, a cryo-EM software package. |
+| [ccpem/ccpem-pipeliner (GitLab)](https://gitlab.com/ccpem/ccpem-pipeliner) | 9 | 2026-12-18 | Python pipeliner for CCP-EM and RELION |
 | [scipion-em/scipion-app](https://github.com/scipion-em/scipion-app) | 7 | 2026-11-05 | Base Scipion application that is based on pyworkflow and all extension plugins |
 
 ## People
@@ -178,7 +184,8 @@ _Last updated: 2026-12-21_
 | Organization | Repos | Focus |
 |---|---|---|
 | [3dem](https://github.com/3dem) | 21 | RELION and MRC LMB projects |
-| [ccpem](https://github.com/ccpem) | 7 | CCP-EM: mrcfile, pipeliner |
+| [ccpem](https://github.com/ccpem) | 7 | CCP-EM on GitHub: mrcfile, affinity-vae, empiarreader |
+| [ccpem (GitLab)](https://gitlab.com/groups/ccpem) | 33 | CCP-EM main development: pipeliner, EMDA, cryoEF |
 | [cianfrocco-lab](https://github.com/cianfrocco-lab) | 11 | Cloud and automated processing |
 | [copick](https://github.com/copick) | 21 | Collaborative cryo-ET annotation |
 | [cryoem-uoft](https://github.com/cryoem-uoft) | 5 | cryoSPARC tools |

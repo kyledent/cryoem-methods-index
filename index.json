@@ -30,7 +30,8 @@
     {"login": "warpem", "note": "Warp / M"},
     {"login": "ml-struct-bio", "note": "cryoDRGN and related (Zhong lab)"},
     {"login": "teamtomo", "note": "Modular Python tools for cryo-EM and cryo-ET"},
-    {"login": "ccpem", "note": "CCP-EM: mrcfile, pipeliner"},
+    {"login": "ccpem", "note": "CCP-EM on GitHub: mrcfile, affinity-vae, empiarreader"},
+    {"login": "ccpem", "host": "gitlab.com", "note": "CCP-EM main development: pipeliner, EMDA, cryoEF"},
     {"login": "I2PC", "note": "Xmipp"},
     {"login": "scipion-em", "note": "Scipion and its plugins"},
     {"login": "cryoem-uoft", "note": "cryoSPARC tools"},
@@ -81,6 +82,12 @@
     {"repo": "pemsley/coot", "area": "Model building"},
     {"repo": "alexjnoble/VirtualIce", "area": "Simulation"},
     {"repo": "azazellochg/3DEM-conventions", "area": "File formats"},
-    {"repo": "directelectron/deapi", "area": "Data collection"}
+    {"repo": "directelectron/deapi", "area": "Data collection"},
+    {"repo": "ccpem/ccpem-pipeliner", "host": "gitlab.com", "area": "Workflows"},
+    {"repo": "ccpem/emda", "host": "gitlab.com", "area": "Post-processing"},
+    {"repo": "ccpem/cryoef", "host": "gitlab.com", "area": "Data collection"},
+    {"repo": "deepet/faket", "host": "gitlab.com", "area": "Simulation"},
+    {"repo": "gchojnowski/checkmysequence", "host": "gitlab.com", "area": "Model building"},
+    {"repo": "gchojnowski/doubleHelix", "host": "gitlab.com", "area": "Model building"}
   ]
 }
