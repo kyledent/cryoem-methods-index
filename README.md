@@ -19,7 +19,7 @@ _Last updated: 2026-12-21_
 | [IsoNet-cryoET/IsoNet](https://github.com/IsoNet-cryoET/IsoNet) | 92 | 2024-12-29 | MIT (permissive) | Self-supervised learning for isotropic cryoET reconstruction | [Nat Commun 2022](https://doi.org/10.1038/s41467-022-33957-8)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.07.17.452128) |
 | [StochasticAnalytics/emClarity](https://github.com/StochasticAnalytics/emClarity) | 42 | 2025-09-04 | LGPL-3.0 (weak copyleft) |  | [Nat Methods 2018](https://doi.org/10.1038/s41592-018-0167-z)<br>[bioRxiv 2017 (preprint)](https://doi.org/10.1101/231605) |
 | [copick/copick](https://github.com/copick/copick) | 35 | 2026-12-12 | MIT (permissive) | Definitions for a collaborative cryoET annotation tool. | [Protein Sci 2026](https://doi.org/10.1002/pro.70578) |
-| [turonova/novaCTF](https://github.com/turonova/novaCTF) | 34 | 2026-12-08 | ⚠️ none | 3D-CTF correction for cryo-electron tomography | [J Struct Biol 2017](https://doi.org/10.1016/j.jsb.2017.07.007) |
+| [turonova/novaCTF](https://github.com/turonova/novaCTF) | 34 | 2026-12-08 | GPL-3.0 (copyleft) ✔ | 3D-CTF correction for cryo-electron tomography | [J Struct Biol 2017](https://doi.org/10.1016/j.jsb.2017.07.007) |
 | [teamtomo/teamtomo](https://github.com/teamtomo/teamtomo) | 23 | 2026-12-21 | BSD-3-Clause (permissive) | modular Python packages for cryo-EM and cryo-ET | [Zenodo 2026 (software DOI)](https://doi.org/10.5281/zenodo.18405652) |
 
 ### Data
@@ -34,7 +34,7 @@ _Last updated: 2026-12-21_
 |---|---|---|---|---|---|
 | [eisfabian/PACEtomo](https://github.com/eisfabian/PACEtomo) | 46 | 2026-12-04 | GPL-3.0 (copyleft) | Parallel cryo electron tomography via beam image shift | [Nat Methods 2022](https://doi.org/10.1038/s41592-022-01690-1)<br>[bioRxiv 2022 (preprint)](https://doi.org/10.1101/2022.04.07.487557) |
 | [eisfabian/SPACEtomo](https://github.com/eisfabian/SPACEtomo) | 26 | 2026-12-21 | GPL-3.0 (copyleft) | Smart Parallel Automated Cryo Electron tomography | [Nat Methods 2024](https://doi.org/10.1038/s41592-024-02373-9)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.12.14.571776) |
-| [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy) | 18 | 2025-03-09 | ⚠️ none | Public release of Ptolemy package for automated targeting of Cryo-EM grids | [IUCrJ 2023](https://doi.org/10.1107/S2052252522010612)<br>[arXiv 2021 (preprint)](https://arxiv.org/abs/2112.01534) |
+| [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy) | 18 | 2025-03-09 | ⚠️ CC-BY-NC-4.0 (non-commercial) ✔ | Public release of Ptolemy package for automated targeting of Cryo-EM grids | [IUCrJ 2023](https://doi.org/10.1107/S2052252522010612)<br>[arXiv 2021 (preprint)](https://arxiv.org/abs/2112.01534) |
 | [wright-cemrc-projects/cryoet-montage](https://github.com/wright-cemrc-projects/cryoet-montage) | 17 | 2024-10-25 | MIT (permissive) | SerialEM, Python, and Unity Simulations for Cryo-Electron Tomography and Montage Tomography. | [J Struct Biol 2022](https://doi.org/10.1016/j.jsb.2022.107860)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.11.02.466666) |
 | [directelectron/deapi](https://github.com/directelectron/deapi) | 7 | 2026-12-17 | MIT (permissive) | The python api for interacting with DE Mission Control Software |  |
 | [ccpem/cryoef (GitLab)](https://gitlab.com/ccpem/cryoef) | 0 | 2019-12-03 | MIT (permissive) | cryoEF is a command-line tool for analysing the orientation distribution of single-particle EM data according to the algorithm described in Naydenova and Russo, 2017 | [Nat Commun 2017](https://doi.org/10.1038/s41467-017-00782-3) |
@@ -53,8 +53,8 @@ _Last updated: 2026-12-21_
 | [ml-struct-bio/cryodrgn](https://github.com/ml-struct-bio/cryodrgn) | 397 | 2026-12-18 | GPL-3.0 (copyleft) | Neural networks for cryo-EM reconstruction | [Nat Methods 2021](https://doi.org/10.1038/s41592-020-01049-4)<br>[bioRxiv 2020 (preprint)](https://doi.org/10.1101/2020.03.27.003871) |
 | [bytedance/cryostar](https://github.com/bytedance/cryostar) | 68 | 2024-11-04 | Apache-2.0 (permissive) | Leveraging Structural Priors and Constraints for Cryo-EM Heterogeneous Reconstruction | [Nat Methods 2024](https://doi.org/10.1038/s41592-024-02486-1)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.10.31.564872) |
 | [ml-struct-bio/drgnai](https://github.com/ml-struct-bio/drgnai) | 62 | 2026-04-07 | GPL-3.0 (copyleft) |  | [Nat Methods 2025](https://doi.org/10.1038/s41592-025-02720-4)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.05.30.596729) |
-| [ml-struct-bio/CryoBench](https://github.com/ml-struct-bio/CryoBench) | 43 | 2026-06-02 | ⚠️ none | Diverse and challenging datasets for the heterogeneity problem in cryo-EM | [NeurIPS 2024](https://doi.org/10.52202/079017-2840)<br>[arXiv 2024 (preprint)](https://arxiv.org/abs/2408.05526) |
-| [3dem/DynaMight](https://github.com/3dem/DynaMight) | 34 | 2025-09-18 | ⚠️ non-standard | Tool for reconstruction and analysis of continuous heterogeneity of a cryo-EM dataset | [Nat Methods 2024](https://doi.org/10.1038/s41592-024-02377-5)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.10.18.562877) |
+| [ml-struct-bio/CryoBench](https://github.com/ml-struct-bio/CryoBench) | 43 | 2026-06-02 | ⚠️ none ✔ | Diverse and challenging datasets for the heterogeneity problem in cryo-EM | [NeurIPS 2024](https://doi.org/10.52202/079017-2840)<br>[arXiv 2024 (preprint)](https://arxiv.org/abs/2408.05526) |
+| [3dem/DynaMight](https://github.com/3dem/DynaMight) | 34 | 2025-09-18 | BSD-3-Clause (permissive) ✔ | Tool for reconstruction and analysis of continuous heterogeneity of a cryo-EM dataset | [Nat Methods 2024](https://doi.org/10.1038/s41592-024-02377-5)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.10.18.562877) |
 | [bpowell122/tomodrgn](https://github.com/bpowell122/tomodrgn) | 33 | 2026-10-23 | GPL-3.0 (copyleft) | Neural networks to analyze structural heterogeneity in cryo-electron sub-tomograms | [Nat Methods 2024](https://doi.org/10.1038/s41592-024-02210-z)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.05.31.542975) |
 
 ### Model building
@@ -80,16 +80,16 @@ _Last updated: 2026-12-21_
 |---|---|---|---|---|---|
 | [rsanchezgarc/deepEMhancer](https://github.com/rsanchezgarc/deepEMhancer) | 62 | 2026-09-25 | Apache-2.0 (permissive) | Deep learning for cryo-EM maps post-processing | [Commun Biol 2021](https://doi.org/10.1038/s42003-021-02399-1)<br>[bioRxiv 2020 (preprint)](https://doi.org/10.1101/2020.06.12.148296) |
 | [bforsbe/OccuPy](https://github.com/bforsbe/OccuPy) | 20 | 2026-01-23 | GPL-3.0 (copyleft) |  | [Nat Commun 2023](https://doi.org/10.1038/s41467-023-41478-1)<br>[bioRxiv 2023 (preprint)](https://doi.org/10.1101/2023.01.18.524529) |
-| [cryoTUD/locscale](https://github.com/cryoTUD/locscale) | 8 | 2026-11-22 | ⚠️ non-standard | LocScale / LocScale-2.0 local map sharpening | [eLife 2017](https://doi.org/10.7554/eLife.27131)<br>[bioRxiv 2017 (preprint)](https://doi.org/10.1101/121913)<br>[Nat Commun 2026](https://doi.org/10.1038/s41467-026-75327-8)<br>[bioRxiv 2025 (preprint)](https://doi.org/10.1101/2025.09.11.674726) |
+| [cryoTUD/locscale](https://github.com/cryoTUD/locscale) | 8 | 2026-11-22 | BSD-3-Clause (permissive) ✔ | LocScale / LocScale-2.0 local map sharpening | [eLife 2017](https://doi.org/10.7554/eLife.27131)<br>[bioRxiv 2017 (preprint)](https://doi.org/10.1101/121913)<br>[Nat Commun 2026](https://doi.org/10.1038/s41467-026-75327-8)<br>[bioRxiv 2025 (preprint)](https://doi.org/10.1101/2025.09.11.674726) |
 | [ccpem/emda (GitLab)](https://gitlab.com/ccpem/emda) | 3 | 2026-12-17 | MPL-2.0 (weak copyleft) | EM map manipulation tools | [J Struct Biol 2022](https://doi.org/10.1016/j.jsb.2021.107826)<br>[bioRxiv 2021 (preprint)](https://doi.org/10.1101/2021.07.26.453750) |
 
 ### Segmentation
 
 | Project | ★ | Last push | License | Description | Papers |
 |---|---|---|---|---|---|
-| [teamtomo/membrain-seg](https://github.com/teamtomo/membrain-seg) | 95 | 2026-07-20 | ⚠️ non-standard | membrane segmentation in 3D for cryo-ET | [Nat Methods 2026](https://doi.org/10.1038/s41592-026-03178-8)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.01.05.574336) |
-| [mgflast/easymode](https://github.com/mgflast/easymode) | 50 | 2026-12-11 | ⚠️ non-standard | Pretrained general networks for segmenting cellular cryo-ET | [bioRxiv 2026 (preprint)](https://doi.org/10.64898/2026.05.19.726344) |
-| [mgflast/Ais](https://github.com/mgflast/Ais) | 33 | 2026-12-13 | ⚠️ none |  | [eLife 2024](https://doi.org/10.7554/eLife.98552)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.04.04.586917) |
+| [teamtomo/membrain-seg](https://github.com/teamtomo/membrain-seg) | 95 | 2026-07-20 | BSD-3-Clause (permissive) ✔ | membrane segmentation in 3D for cryo-ET | [Nat Methods 2026](https://doi.org/10.1038/s41592-026-03178-8)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.01.05.574336) |
+| [mgflast/easymode](https://github.com/mgflast/easymode) | 50 | 2026-12-11 | GPL-3.0-or-later (copyleft) ✔ | Pretrained general networks for segmenting cellular cryo-ET | [bioRxiv 2026 (preprint)](https://doi.org/10.64898/2026.05.19.726344) |
+| [mgflast/Ais](https://github.com/mgflast/Ais) | 33 | 2026-12-13 | GPL-3.0 (copyleft) ✔ |  | [eLife 2024](https://doi.org/10.7554/eLife.98552)<br>[bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.04.04.586917) |
 | [SMLC-NYSBC/TARDIS](https://github.com/SMLC-NYSBC/TARDIS) | 25 | 2026-12-06 | MIT (permissive) | Transformer And Rapid Dimensionless Instance Segmentation | [bioRxiv 2024 (preprint)](https://doi.org/10.1101/2024.12.19.629196) |
 
 ### Simulation
@@ -112,7 +112,7 @@ _Last updated: 2026-12-21_
 
 | Project | ★ | Last push | License | Description | Papers |
 |---|---|---|---|---|---|
-| [cryoem/eman2](https://github.com/cryoem/eman2) | 170 | 2026-12-02 | ⚠️ none | A scientific image processing software suite with a focus on CryoEM and CryoET | [J Struct Biol 2007](https://doi.org/10.1016/j.jsb.2006.05.009) |
+| [cryoem/eman2](https://github.com/cryoem/eman2) | 170 | 2026-12-02 | BSD-3-Clause OR GPL-2.0-or-later (permissive) ✔ | A scientific image processing software suite with a focus on CryoEM and CryoET | [J Struct Biol 2007](https://doi.org/10.1016/j.jsb.2006.05.009) |
 | [warpem/warp](https://github.com/warpem/warp) | 92 | 2026-12-18 | GPL-3.0 (copyleft) |  | [Nat Methods 2019](https://doi.org/10.1038/s41592-019-0580-y)<br>[bioRxiv 2018 (preprint)](https://doi.org/10.1101/338558)<br>[Nat Methods 2021](https://doi.org/10.1038/s41592-020-01054-7)<br>[bioRxiv 2020 (preprint)](https://doi.org/10.1101/2020.06.05.136341) |
 
 ### Workflows
@@ -126,29 +126,37 @@ _Last updated: 2026-12-21_
 
 ## License analysis
 
-Licenses as detected by the GitHub and GitLab APIs. Check the repository before relying on this.
+Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were checked by hand. Always read the repository's own terms before reuse.
 
 | Class | Projects |
 |---|---|
-| Permissive | 17 |
+| Permissive | 21 |
 | Weak copyleft | 4 |
-| Copyleft | 15 |
-| Non-standard | 5 |
-| None | 6 |
+| Copyleft | 18 |
+| Non-commercial | 1 |
+| Non-standard | 1 |
+| None | 2 |
 
-Projects with no detected license, a non-standard license, or unknown status. With no license, default copyright applies, so reuse needs permission from the authors:
+### Hand-reviewed
 
-- [3dem/DynaMight](https://github.com/3dem/DynaMight): non-standard
-- [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy): none
-- [cryoTUD/locscale](https://github.com/cryoTUD/locscale): non-standard
-- [cryoem/eman2](https://github.com/cryoem/eman2): none
+| Project | License | Finding | Reviewed |
+|---|---|---|---|
+| [3dem/DynaMight](https://github.com/3dem/DynaMight) | BSD-3-Clause | LICENSE is standard BSD 3-Clause text with a 'BSD License' heading that GitHub does not recognise. | 2026-12-21 |
+| [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy) | CC-BY-NC-4.0 | No LICENSE file. The README states CC BY-NC 4.0, so no commercial use, and it is not an OSI open-source licence. | 2026-12-21 |
+| [cryoTUD/locscale](https://github.com/cryoTUD/locscale) | BSD-3-Clause | LICENSE is BSD 3-Clause with an added TU Delft copyright-disclaimer header. | 2026-12-21 |
+| [cryoem/eman2](https://github.com/cryoem/eman2) | BSD-3-Clause OR GPL-2.0-or-later | No LICENSE file. README and source headers state a joint BSD/GPL licence, but some dependencies are GPL-only, so BSD use is your responsibility. | 2026-12-21 |
+| [mgflast/Ais](https://github.com/mgflast/Ais) | GPL-3.0 | Licence file is at Ais/LICENSE.txt, not the repo root (its header names 'Pom', the author's other project). | 2026-12-21 |
+| [mgflast/easymode](https://github.com/mgflast/easymode) | GPL-3.0-or-later | LICENSE.txt is GPL v3 behind a custom preamble; pyproject declares GPL-3.0-or-later. | 2026-12-21 |
+| [ml-struct-bio/CryoBench](https://github.com/ml-struct-bio/CryoBench) | NONE | Confirmed: no licence anywhere in the repo or README. Default copyright applies. | 2026-12-21 |
+| [teamtomo/membrain-seg](https://github.com/teamtomo/membrain-seg) | BSD-3-Clause | LICENSE is standard BSD 3-Clause text with a 'BSD License' heading. | 2026-12-21 |
+| [turonova/novaCTF](https://github.com/turonova/novaCTF) | GPL-3.0 | No LICENSE file; the README states GPL v3. | 2026-12-21 |
+
+### Awaiting review
+
+No license detected, a non-standard license, or unknown status. With no license, default copyright applies, so reuse needs permission from the authors:
+
 - [deepet/faket (GitLab)](https://gitlab.com/deepet/faket): none
-- [mgflast/Ais](https://github.com/mgflast/Ais): none
-- [mgflast/easymode](https://github.com/mgflast/easymode): non-standard
-- [ml-struct-bio/CryoBench](https://github.com/ml-struct-bio/CryoBench): none
-- [teamtomo/membrain-seg](https://github.com/teamtomo/membrain-seg): non-standard
 - [topf-lab/tempy-reff (GitLab)](https://gitlab.com/topf-lab/tempy-reff): non-standard
-- [turonova/novaCTF](https://github.com/turonova/novaCTF): none
 
 ## People
 

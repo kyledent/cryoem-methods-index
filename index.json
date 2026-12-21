@@ -262,7 +262,12 @@
           "label": "bioRxiv 2023",
           "url": "https://doi.org/10.1101/2023.10.18.562877"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "BSD-3-Clause",
+        "note": "LICENSE is standard BSD 3-Clause text with a 'BSD License' heading that GitHub does not recognise.",
+        "reviewed": "2026-12-21"
+      }
     },
     {
       "repo": "warpem/warp",
@@ -299,7 +304,12 @@
           "label": "J Struct Biol 2007",
           "url": "https://doi.org/10.1016/j.jsb.2006.05.009"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "BSD-3-Clause OR GPL-2.0-or-later",
+        "note": "No LICENSE file. README and source headers state a joint BSD/GPL licence, but some dependencies are GPL-only, so BSD use is your responsibility.",
+        "reviewed": "2026-12-21"
+      }
     },
     {
       "repo": "I2PC/xmipp3",
@@ -381,7 +391,12 @@
           "label": "bioRxiv 2024",
           "url": "https://doi.org/10.1101/2024.01.05.574336"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "BSD-3-Clause",
+        "note": "LICENSE is standard BSD 3-Clause text with a 'BSD License' heading.",
+        "reviewed": "2026-12-21"
+      }
     },
     {
       "repo": "ml-struct-bio/cryodrgn",
@@ -429,7 +444,12 @@
           "label": "arXiv 2024",
           "url": "https://arxiv.org/abs/2408.05526"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "NONE",
+        "note": "Confirmed: no licence anywhere in the repo or README. Default copyright applies.",
+        "reviewed": "2026-12-21"
+      }
     },
     {
       "repo": "bpowell122/tomodrgn",
@@ -546,7 +566,12 @@
           "label": "arXiv 2021",
           "url": "https://arxiv.org/abs/2112.01534"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "CC-BY-NC-4.0",
+        "note": "No LICENSE file. The README states CC BY-NC 4.0, so no commercial use, and it is not an OSI open-source licence.",
+        "reviewed": "2026-12-21"
+      }
     },
     {
       "repo": "IsoNet-cryoET/IsoNet",
@@ -621,7 +646,12 @@
           "label": "J Struct Biol 2017",
           "url": "https://doi.org/10.1016/j.jsb.2017.07.007"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "GPL-3.0",
+        "note": "No LICENSE file; the README states GPL v3.",
+        "reviewed": "2026-12-21"
+      }
     },
     {
       "repo": "StochasticAnalytics/emClarity",
@@ -863,7 +893,12 @@
           "label": "bioRxiv 2025",
           "url": "https://doi.org/10.1101/2025.09.11.674726"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "BSD-3-Clause",
+        "note": "LICENSE is BSD 3-Clause with an added TU Delft copyright-disclaimer header.",
+        "reviewed": "2026-12-21"
+      }
     },
     {
       "repo": "topf-lab/tempy-reff",
@@ -898,7 +933,12 @@
           "label": "bioRxiv 2026",
           "url": "https://doi.org/10.64898/2026.05.19.726344"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "GPL-3.0-or-later",
+        "note": "LICENSE.txt is GPL v3 behind a custom preamble; pyproject declares GPL-3.0-or-later.",
+        "reviewed": "2026-12-21"
+      }
     },
     {
       "repo": "mgflast/Ais",
@@ -914,7 +954,12 @@
           "label": "bioRxiv 2024",
           "url": "https://doi.org/10.1101/2024.04.04.586917"
         }
-      ]
+      ],
+      "license_review": {
+        "spdx": "GPL-3.0",
+        "note": "Licence file is at Ais/LICENSE.txt, not the repo root (its header names 'Pom', the author's other project).",
+        "reviewed": "2026-12-21"
+      }
     }
   ]
 }

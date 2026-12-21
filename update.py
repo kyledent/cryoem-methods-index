@@ -86,6 +86,7 @@ def fetch_project(p):
 
 PERMISSIVE = {"MIT", "BSD-2-CLAUSE", "BSD-3-CLAUSE", "APACHE-2.0", "ISC", "UNLICENSE", "0BSD",
               "ZLIB", "BSL-1.0", "MIT-0", "CC0-1.0", "PSF-2.0"}
+NON_COMMERCIAL = {"CC-BY-NC-4.0", "CC-BY-NC-SA-4.0", "CC-BY-NC-ND-4.0"}
 WEAK_COPYLEFT = {"LGPL-2.1", "LGPL-3.0", "LGPL-2.1-ONLY", "LGPL-3.0-ONLY", "LGPL-2.1-OR-LATER",
                  "LGPL-3.0-OR-LATER", "MPL-2.0", "EPL-1.0", "EPL-2.0", "CDDL-1.0"}
 COPYLEFT = {"GPL-2.0", "GPL-3.0", "GPL-2.0-ONLY", "GPL-3.0-ONLY", "GPL-2.0-OR-LATER",
@@ -102,6 +103,11 @@ def gitlab_license(lic):
 
 def license_class(spdx):
     s = (spdx or "UNKNOWN").upper()
+    if " OR " in s:  # dual licence: you may choose the most permissive option
+        classes = [license_class(part.strip()) for part in s.split(" OR ")]
+        for c in ("Permissive", "Weak copyleft", "Copyleft"):
+            if c in classes:
+                return c
     if s == "NONE":
         return "None"
     if s == "NOASSERTION":
@@ -114,37 +120,57 @@ def license_class(spdx):
         return "Weak copyleft"
     if s in COPYLEFT:
         return "Copyleft"
+    if s in NON_COMMERCIAL:
+        return "Non-commercial"
     return "Other"
 
 
-def render_license(spdx):
+def effective_license(r):
+    """A hand review in index.json overrides what the API detected."""
+    review = r.get("license_review")
+    return review["spdx"] if review else r.get("license")
+
+
+def render_license(spdx, reviewed=False):
     cls = license_class(spdx)
+    mark = " ✔" if reviewed else ""
+    if cls == "Non-commercial":
+        return f"⚠️ {spdx} (non-commercial){mark}"
     if cls == "None":
-        return "⚠️ none"
+        return f"⚠️ none{mark}"
     if cls == "Non-standard":
         return "⚠️ non-standard"
     if cls == "Unknown":
         return "?"
-    return f"{spdx} ({cls.lower()})"
+    return f"{spdx} ({cls.lower()}){mark}"
 
 
 def license_section(projects):
-    order = ["Permissive", "Weak copyleft", "Copyleft", "Other", "Non-standard", "None", "Unknown"]
+    order = ["Permissive", "Weak copyleft", "Copyleft", "Non-commercial", "Other", "Non-standard", "None", "Unknown"]
     counts = {c: 0 for c in order}
-    flagged = []
+    flagged, reviewed = [], []
     for _, r in projects:
-        cls = license_class(r.get("license"))
+        cls = license_class(effective_license(r))
         counts[cls] += 1
-        if cls in ("None", "Non-standard", "Unknown"):
+        if r.get("license_review"):
+            reviewed.append((r["label"], r["url"], r["license_review"]))
+        elif cls in ("None", "Non-standard", "Unknown"):
             flagged.append((r["label"], r["url"], cls))
     out = ["## License analysis", "",
-           "Licenses as detected by the GitHub and GitLab APIs. Check the repository before relying on this.", "",
+           "Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were checked by hand. "
+           "Always read the repository's own terms before reuse.", "",
            "| Class | Projects |", "|---|---|"]
     out += [f"| {c} | {counts[c]} |" for c in order if counts[c]]
     out.append("")
+    if reviewed:
+        out += ["### Hand-reviewed", "", "| Project | License | Finding | Reviewed |", "|---|---|---|---|"]
+        out += [f"| [{label}]({url}) | {rv['spdx']} | {cell(rv['note'])} | {rv['reviewed']} |"
+                for label, url, rv in sorted(reviewed)]
+        out.append("")
     if flagged:
-        out += ["Projects with no detected license, a non-standard license, or unknown status. With no license, "
-                "default copyright applies, so reuse needs permission from the authors:", ""]
+        out += ["### Awaiting review", "",
+                "No license detected, a non-standard license, or unknown status. With no license, default copyright "
+                "applies, so reuse needs permission from the authors:", ""]
         out += [f"- [{label}]({url}): {cls.lower()}" for label, url, cls in sorted(flagged)]
         out.append("")
     return out
@@ -238,12 +264,14 @@ def main():
                 desc = f"{desc} — {p['note']}" if desc else p["note"]
             r["desc"] = desc
             r["papers"] = render_papers(p.get("papers", []))
+            if p.get("license_review"):
+                r["license_review"] = p["license_review"]
             projects.append((p["area"], r))
     for area in sorted({a for a, _ in projects}):
         lines += [f"### {area}", "", "| Project | ★ | Last push | License | Description | Papers |", "|---|---|---|---|---|---|"]
         for _, r in sorted((x for x in projects if x[0] == area), key=lambda x: -x[1]["stars"]):
             lines.append(
-                f"| [{r['label']}]({r['url']}) | {r['stars']} | {r['pushed']} | {render_license(r.get('license'))} | {cell(r['desc'])} | {r['papers']} |"
+                f"| [{r['label']}]({r['url']}) | {r['stars']} | {r['pushed']} | {render_license(effective_license(r), bool(r.get('license_review')))} | {cell(r['desc'])} | {r['papers']} |"
             )
         lines.append("")
 
