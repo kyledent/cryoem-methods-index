@@ -259,7 +259,7 @@ def main():
         "Curated by [@kyledent](https://github.com/kyledent). Descriptions are the curator's summaries;",
         "corrections and additions are welcome via issue or pull request.",
         "",
-        f"_Last updated: {date.today().isoformat()}_",
+        f"_Last updated: {date.today().isoformat()}_ · Links are checked weekly: [link report](LINK_REPORT.md)",
         "",
         "## Projects",
         "",

@@ -8,7 +8,7 @@ Papers link to the peer-reviewed publication and, where one exists, its preprint
 Curated by [@kyledent](https://github.com/kyledent). Descriptions are the curator's summaries;
 corrections and additions are welcome via issue or pull request.
 
-_Last updated: 2026-12-21_
+_Last updated: 2026-12-21_ · Links are checked weekly: [link report](LINK_REPORT.md)
 
 ## Projects
 

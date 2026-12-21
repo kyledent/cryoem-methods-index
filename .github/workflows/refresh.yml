@@ -10,12 +10,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: python update.py
+      - name: Refresh README from GitHub/GitLab
+        run: python update.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - run: |
+      - name: Check links
+        id: links
+        run: python check_links.py || echo "broken=1" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit refresh and link report
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md cache.json
+          git add README.md cache.json LINK_REPORT.md
           git diff --cached --quiet || git commit -m "Refresh index"
           git push
+      - name: Fail if any link is broken
+        if: steps.links.outputs.broken == '1'
+        run: |
+          echo "::error::Broken links found; see LINK_REPORT.md or this run's summary."
+          exit 1
