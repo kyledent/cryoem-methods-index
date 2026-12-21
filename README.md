@@ -23,7 +23,7 @@ _Last updated: 2026-12-21_
 | [turonova/novaCTF](https://github.com/turonova/novaCTF) | 34 | 2026-12-08 | GPL-3.0 (copyleft) ✔ | 3D-CTF correction for cryo-electron tomography | [J Struct Biol 2017](https://doi.org/10.1016/j.jsb.2017.07.007) |
 | [teamtomo/teamtomo](https://github.com/teamtomo/teamtomo) | 23 | 2026-12-21 | BSD-3-Clause (permissive) | modular Python packages for cryo-EM and cryo-ET | [Zenodo 2026 (software DOI)](https://doi.org/10.5281/zenodo.18405652) |
 | [IMOD (external)](https://bio3d.colorado.edu/imod/) | – | – | GPL-2.0 (copyleft) ✔ | Tomographic reconstruction, modelling and visualisation — Not on GitHub/GitLab: Mercurial repo at bio3d.colorado.edu/imod/nightlyBuilds/IMOD (see bio3d.colorado.edu/imod/source.html) | [J Struct Biol 1996](https://doi.org/10.1006/jsbi.1996.0013) |
-| [Dynamo (external)](https://www.dynamo-em.org) | – | – | ? not stated ✔ | Subtomogram averaging (MATLAB and standalone) — No public code repository: tar packages (MATLAB version + standalone with MCR) via Google Drive links on the Dynamo wiki Downloads page | [J Struct Biol 2012](https://doi.org/10.1016/j.jsb.2011.12.017)<br>[Acta Cryst D 2017](https://doi.org/10.1107/S2059798317003369) |
+| [Dynamo (external)](https://www.dynamo-em.org) | – | – | LicenseRef-Dynamo-MIT-style (permissive) ✔ | Subtomogram averaging (MATLAB and standalone) — No public code repository: tar packages (MATLAB version + standalone with MCR) via Google Drive links on the Dynamo wiki Downloads page | [J Struct Biol 2012](https://doi.org/10.1016/j.jsb.2011.12.017)<br>[Acta Cryst D 2017](https://doi.org/10.1107/S2059798317003369) |
 
 ### Data
 
@@ -137,20 +137,19 @@ Licenses are detected by the GitHub and GitLab APIs; entries marked ✔ were che
 
 | Class | Projects |
 |---|---|
-| Permissive | 23 |
+| Permissive | 24 |
 | Weak copyleft | 4 |
 | Copyleft | 22 |
 | Non-commercial | 1 |
 | Non-standard | 1 |
 | None | 2 |
-| Unknown | 1 |
 
 ### Hand-reviewed
 
 | Project | License | Finding | Reviewed |
 |---|---|---|---|
 | [3dem/DynaMight](https://github.com/3dem/DynaMight) | BSD-3-Clause | LICENSE is standard BSD 3-Clause text with a 'BSD License' heading that GitHub does not recognise. | 2026-12-21 |
-| [Dynamo (external)](https://www.dynamo-em.org) | UNKNOWN | No software licence stated on the Dynamo wiki; the CC BY-SA notice covers the wiki text only. Terms may be inside the download package, which was not checked. | 2026-12-21 |
+| [Dynamo (external)](https://www.dynamo-em.org) | LicenseRef-Dynamo-MIT-style | licenses/license_dynamo.txt in the MATLAB download package (dynamoForMatlab.tar): short MIT-style permissive licence, (c) 2012 Castaño-Díez & Stahlberg, University of Basel. Free use 'without restriction', provided the notice is kept; no warranty. The standalone build also bundles MathWorks MCR libraries, which have their own licence. | 2026-12-21 |
 | [IMOD (external)](https://bio3d.colorado.edu/imod/) | GPL-2.0 | COPYRIGHT.txt: GPL-2.0, with the libraries written entirely in C/C++ under LGPL. Copyright Regents of the University of Colorado. | 2026-12-21 |
 | [SBC-Utrecht/PyTom](https://github.com/SBC-Utrecht/PyTom) | GPL-2.0 | LICENSE file is GPL v2. The README licence paragraph uses 'version 3 or later' wording but links to GPL-2.0, so the repo is internally inconsistent. | 2026-12-21 |
 | [SMLC-NYSBC/ptolemy](https://github.com/SMLC-NYSBC/ptolemy) | CC-BY-NC-4.0 | No LICENSE file. The README states CC BY-NC 4.0, so no commercial use, and it is not an OSI open-source licence. | 2026-12-21 |

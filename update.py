@@ -87,7 +87,7 @@ def fetch_project(p):
 
 # --- License analysis -------------------------------------------------------
 
-PERMISSIVE = {"LICENSEREF-JANELIA-1.2", "MIT", "BSD-2-CLAUSE", "BSD-3-CLAUSE", "APACHE-2.0", "ISC", "UNLICENSE", "0BSD",
+PERMISSIVE = {"LICENSEREF-JANELIA-1.2", "LICENSEREF-DYNAMO-MIT-STYLE", "MIT", "BSD-2-CLAUSE", "BSD-3-CLAUSE", "APACHE-2.0", "ISC", "UNLICENSE", "0BSD",
               "ZLIB", "BSL-1.0", "MIT-0", "CC0-1.0", "PSF-2.0"}
 NON_COMMERCIAL = {"CC-BY-NC-4.0", "CC-BY-NC-SA-4.0", "CC-BY-NC-ND-4.0"}
 WEAK_COPYLEFT = {"LGPL-2.1", "LGPL-3.0", "LGPL-2.1-ONLY", "LGPL-3.0-ONLY", "LGPL-2.1-OR-LATER",
