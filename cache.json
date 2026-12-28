@@ -294,14 +294,14 @@
   "label": "3dem/relion",
   "license": "GPL-2.0",
   "pushed": "2026-12-17",
-  "stars": 572,
+  "stars": 574,
   "url": "https://github.com/3dem/relion"
  },
  "project:github.com/I2PC/xmipp3": {
   "desc": "Xmipp is a suite of image processing programs, primarily aimed at single-particle 3D electron microscopy.",
   "label": "I2PC/xmipp3",
   "license": "GPL-3.0",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-22",
   "stars": 44,
   "url": "https://github.com/I2PC/xmipp3"
  },
@@ -350,7 +350,7 @@
   "label": "SMLC-NYSBC/TARDIS",
   "license": "MIT",
   "pushed": "2026-12-06",
-  "stars": 25,
+  "stars": 27,
   "url": "https://github.com/SMLC-NYSBC/TARDIS"
  },
  "project:github.com/SMLC-NYSBC/ptolemy": {
@@ -429,7 +429,7 @@
   "desc": "CryoET Data Portal",
   "label": "chanzuckerberg/cryoet-data-portal",
   "license": "MIT",
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-22",
   "stars": 32,
   "url": "https://github.com/chanzuckerberg/cryoet-data-portal"
  },
@@ -437,7 +437,7 @@
   "desc": "Definitions for a collaborative cryoET annotation tool.",
   "label": "copick/copick",
   "license": "MIT",
-  "pushed": "2026-12-12",
+  "pushed": "2026-12-26",
   "stars": 35,
   "url": "https://github.com/copick/copick"
  },
@@ -454,7 +454,7 @@
   "label": "cryoem-uoft/cryosparc-tools",
   "license": "BSD-3-Clause",
   "pushed": "2026-12-15",
-  "stars": 52,
+  "stars": 53,
   "url": "https://github.com/cryoem-uoft/cryosparc-tools"
  },
  "project:github.com/cryoem/eman2": {
@@ -469,7 +469,7 @@
   "desc": "The python api for interacting with DE Mission Control Software",
   "label": "directelectron/deapi",
   "license": "MIT",
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-23",
   "stars": 7,
   "url": "https://github.com/directelectron/deapi"
  },
@@ -493,7 +493,7 @@
   "desc": null,
   "label": "mastcu/SerialEM",
   "license": "NOASSERTION",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-25",
   "stars": 22,
   "url": "https://github.com/mastcu/SerialEM"
  },
@@ -509,7 +509,7 @@
   "desc": null,
   "label": "mgflast/easymode",
   "license": "NOASSERTION",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-24",
   "stars": 50,
   "url": "https://github.com/mgflast/easymode"
  },
@@ -517,8 +517,8 @@
   "desc": "A cryo-electron microscopy image simulation library for building data analysis in JAX",
   "label": "michael-0brien/cryojax",
   "license": "AGPL-3.0",
-  "pushed": "2026-12-17",
-  "stars": 55,
+  "pushed": "2026-12-27",
+  "stars": 56,
   "url": "https://github.com/michael-0brien/cryojax"
  },
  "project:github.com/ml-struct-bio/CryoBench": {
@@ -533,7 +533,7 @@
   "desc": "Neural networks for cryo-EM reconstruction",
   "label": "ml-struct-bio/cryodrgn",
   "license": "GPL-3.0",
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-23",
   "stars": 397,
   "url": "https://github.com/ml-struct-bio/cryodrgn"
  },
@@ -549,8 +549,8 @@
   "desc": "Software for macromolecular model-building",
   "label": "pemsley/coot",
   "license": "GPL-3.0",
-  "pushed": "2026-12-19",
-  "stars": 176,
+  "pushed": "2026-12-24",
+  "stars": 177,
   "url": "https://github.com/pemsley/coot"
  },
  "project:github.com/rsanchezgarc/deepEMhancer": {
@@ -582,14 +582,14 @@
   "label": "teamtomo/membrain-seg",
   "license": "NOASSERTION",
   "pushed": "2026-07-20",
-  "stars": 95,
+  "stars": 96,
   "url": "https://github.com/teamtomo/membrain-seg"
  },
  "project:github.com/teamtomo/teamtomo": {
   "desc": "modular Python packages for cryo-EM and cryo-ET",
   "label": "teamtomo/teamtomo",
   "license": "BSD-3-Clause",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-28",
   "stars": 23,
   "url": "https://github.com/teamtomo/teamtomo"
  },
@@ -622,7 +622,7 @@
   "label": "warpem/miss-alignment",
   "license": "BSD-3-Clause",
   "pushed": "2026-11-24",
-  "stars": 43,
+  "stars": 44,
   "url": "https://github.com/warpem/miss-alignment"
  },
  "project:github.com/warpem/mrc-parser": {
@@ -637,7 +637,7 @@
   "desc": null,
   "label": "warpem/relay",
   "license": "MIT",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-22",
   "stars": 13,
   "url": "https://github.com/warpem/relay"
  },
@@ -661,7 +661,7 @@
   "desc": null,
   "label": "warpem/warp",
   "license": "GPL-3.0",
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-22",
   "stars": 92,
   "url": "https://github.com/warpem/warp"
  },
@@ -693,7 +693,7 @@
   "desc": "Python pipeliner for CCP-EM and RELION",
   "label": "ccpem/ccpem-pipeliner (GitLab)",
   "license": "MPL-2.0",
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-24",
   "stars": 9,
   "url": "https://gitlab.com/ccpem/ccpem-pipeliner"
  },
@@ -709,7 +709,7 @@
   "desc": "EM map manipulation tools",
   "label": "ccpem/emda (GitLab)",
   "license": "MPL-2.0",
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-24",
   "stars": 3,
   "url": "https://gitlab.com/ccpem/emda"
  },
